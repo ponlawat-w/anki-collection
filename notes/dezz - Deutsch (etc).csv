@@ -1,7 +1,7 @@
 Deutsch,Wortart,Thailändisch,Add Reverse
 Alles Gute,Int.,ขอแสดงความยินดี,y
 Bock haben,V.,มีอารมณ์ รู้สึกอยาก(ทำ),y
-Grüßen senden,V.,ส่งคำทักทาย,y
+Grüße senden,V.,ส่งคำทักทาย,y
 Sport treiben,V.,เล่นกีฬา,y
 ab,Präp.,ตั้งแต่ จาก (บุพบท) (a),y
 ab und zu,Adv.,เป็นครั้งคราว เป็นบางครั้ง (!m),y
@@ -44,7 +44,7 @@ aufgeben,V.,ยอมแพ้,y
 aufhören,V.,หยุด (a),y
 aufmachen,[Trennbare] V.,เปิด (ไม่ใช่ไฟฟ้า),y
 aufpassen,V.,ระวัง ดูดี ๆ ตั้งใจดู,y
-aufregend,Adj.,น่าตื่นเต้น,y
+aufregend,Adj.,น่าตื่นเต้น (!s),y
 aufräumen,V.,จัด ทำความสะอาด,y
 aufschreiben,V.,จด,y
 aufstehen,V.,ตื่นนอน (ลุกจากที่นอน),y
@@ -92,7 +92,7 @@ besorgt,Adj.,เป็นกังวล,y
 bestellen,V.,สั่ง,y
 bestätigen,V.,ยืนยัน รับรู้,y
 besuchen,V.,(กริยา)เยี่ยม,y
-betrachten,V.,ดู ตรวจสอบ พิจารณา,y
+betrachten,V.,มองดูอย่างพินิจพิจารณา,y
 beunruhigt,Adj.,ที่กังวล ที่ไม่สบายใจ (!bs),y
 bevor,Konj.,ก่อน,y
 bewölkt,Adj.,ที่มีเมฆ,y
@@ -124,7 +124,7 @@ darüber,Adv.,เกี่ยวกับสิ่งนั้น,y
 dauern,V.,ใช้เวลา,y
 dazu,Adv.,เพื่อสิ่งนั้น ไปยังสิ่งนั้น,y
 denken,V.,คิด เชื่อ (d),y
-dennoch,Adv.,ไม่ว่าอย่างไรก็ตาม (!h),y
+dennoch,Adv.,ไม่ว่าอย่างไรก็ตาม (!t!j),y
 deshalb,Adv.,ดังนั้น เพราะฉะนั้น,y
 deutlich,Adj.,ชัดเจน เห็นได้ชัด เข้าใจได้ (!e),y
 dick,Adj.,อ้วน หนา,y
@@ -141,7 +141,7 @@ drüben,Adv.,แถว ๆ นั้น,y
 dumm,Adj.,โง่,y
 dunkel,Adj.,มืด,y
 durch,Präp.,ผ่านทาง,y
-durchaus,Adv.,เป็นที่แน่นอน (en: definitely),y
+durchaus,Adv.,"เลยทีเดียว อย่างแน่นอน (en: quite, absolutely)",y
 durchqueren,V.,เดินตัด,y
 duschen,V.,อาบน้ำ (ฝักบัว),y
 dürfen,V.,อนุญาต (!e),y
@@ -158,20 +158,20 @@ einige,pron.,บ้าง 2 - 3,y
 einkaufen,V.,ซื้อของ,y
 einladen,V.,ชวน,y
 einmal,Adv.,ครั้งหนึ่ง คราวหนึ่ง,y
+einräumen,V.,จัดเก็บเข้า(ตู้ ชั้น เครื่อง),y
 einschalten,V.,เปิด (สวิตช์) <b><i><u>(ไม่ใช่ machen)</u></i></b>,y
 einschlafen,V.,หลับ (ผลอยหลับ),y
 einschließlich,Präf.,รวมไปถึง รวม…ด้วย,y
 einsteigen,V.,ขึ้น(รถ/ยานพาหนะ),y
 eintreffen,V.,มาถึง (!k),y
 einverstanden sein,V.,เห็นด้วย (!d!zs),y
-einzeln,Adj.,ทีละอัน ที่เป็นเฉพาะคน ที่เป็นแต่ละส่วนตัว (en: individual),y
+einzeln,Adj.,ทีละอัน แต่ละอัน เดี่ยว ๆ (en: single),y
 einziehen,V.,ย้ายเข้ามาอยู่,y
 eiskalt,Adj.,หนาวมาก หนาวจนแข็ง,y
 empfehlen,V.,แนะนำ,y
 endlich,Adv.,ในที่สุด สักที (รอมานาน),y
 entlang,Präp.,ตามแนว ขนานไป,y
 entlangfahren,V.,ไปตามแนว,y
-entscheiden,V.,ตัดสินใจ เลือก,y
 entschuldigen,V.,ยกโทษ ให้อภัย,y
 entweder ~ oder,Konk.,ไม่ ~ ก็ (en: either ~ or),y
 ergänzen,V.,เติม ทำให้สมบูรณ์,y
@@ -220,7 +220,7 @@ frei,Adj.,ว่าง (!l),y
 frei haben,V.,ว่าง (กริยา),y
 fremd,Adj.,แปลก (f),y
 fressen,V.,กิน (ใช้กับสัตว์),y
-freuen,V.,มีความสุข ยินดี (f),y
+freuen,V.,ทำให้ดีใจ ทำให้ยินดี (f),y
 freundlich,Adj.,เป็นมิตร,y
 frisch,Adj.,สด (新鮮),y
 fröhlich,Adj.,[คำคุณศัพท์] ยินดี ปรีดา มีความสุข (!g),y
@@ -239,7 +239,6 @@ gegen,,เกี่ยวกับ (ช่วงเวลา)ประมาณ,
 gegen (Position),Präp.,มุ่งหน้าไปยัง (บุพบท),y
 gegenüber,Präp.,ฝั่งตรงข้าม ด้านหน้า,y
 geheim,Adj.,ที่เปิดเผยไม่ได้ ที่เป็นความลับ,y
-geheimlich,Adj.,ที่ลับ ๆ ล่อ ๆ มีพิรุธ,y
 gehen,V.,ไป (!f),y
 gelb,Adj.,สีเหลือง,y
 gelegentlich,Adv.,ตามโอกาส แล้วแต่โอกาส บางครั้ง,y
@@ -256,13 +255,14 @@ geschieden,Adj.,หย่า,y
 gespannt sein,V.,ตั้งหน้าตั้งตารอ น่าสนุก 楽しみ,y
 gestern,Adv.,เมื่อวาน,y
 gestresst,Adj.,เครียด,y
+gesund,Adj.,สุขภาพดี ที่ดีต่อสุขภาพ,y
 getrent,Adv.,แยกกัน (จ่ายแยก),y
 gewinnen,V.,ชนะ,y
-gewöhnlich,Adj.,โดยทั่วไป ธรรมดา ไม่แปลก โดยเฉลี่ย,y
+gewöhnlich,Adj.,ธรรมดา ไม่แปลก ตามปกติ (!n),y
 glauben,V.,เชื่อ,y
 gleich (adj),Adj.,เกือบ ใกล้เคียง คล้าย ๆ (!a),y
 gleich (adv),Adv.,เดี๋ยว อีกแปป (!b),y
-gleifalls,,เช่นกัน (!gn),y
+gleichfalls,,เช่นกัน (!gn),y
 glücklich,Adj.,มีความสุข สุขใจ โชคดี (!f),y
 gratis,Adj.,ฟรี (!k),y
 grau,Adj.,สีเทา,y
@@ -275,7 +275,7 @@ halb,Adj.,ครึ่งหนึ่ง,y
 halten,V.,หยุด (h),y
 hassen,V.,เกลียดชัง,y
 heimfahren,V.,กลับบ้าน (ไปบ้าน),y
-heimlich,Adj.,ที่เป็นความลับ ที่แอบ ๆ,y
+heimlich,Adj.,ที่แอบ ๆ ที่ลับ ๆ ล่อ ๆ,y
 heiraten,V.,แต่งงาน (!v),y
 heiß,Adj.,ร้อน,y
 hektisch,Adj.,ใจร้อน เร่งรีบ,y
@@ -297,7 +297,7 @@ hinein,Adv.,ข้างใน เข้าไปข้างใน (นั้�
 hineingehen,V.,เข้าไปข้างใน (~g),y
 hinfahren,V.,ไปที่นั่น,y
 hinfallen,V.,ล้มลง,y
-hingegen,Konj.,อย่างไรก็ตาม (!d),y
+hingegen,Konj.,ในทางกลับกัน (!d),y
 hinten,Adv.,ที่ด้านหลัง,y
 hinter,Präp.,ด้านหลัง,y
 hinwollen,V.,ตั้งใจจะไป,y
@@ -314,7 +314,7 @@ höher,,สูงกว่า (ขั้นกว่าของ hoch),y
 hören,V.,ได้ยิน,y
 hübsch,Adj.,น่ารัก,y
 im Internet surfen,V.,เล่นอินเทอร์เน็ต,y
-im Kreis drehen,,หันหลัง กลับหลังหัน,y
+im Kreis drehen,,หมุนตัวไปรอบ ๆ,y
 im Stress sein,V.,เครียด,y
 immer,Adv.,เสมอ ๆ,y
 in Ordnung,,โอเค ปกติดี,y
@@ -471,6 +471,7 @@ problematisch,Adj.,ที่มีปัญหา,y
 prüfen,V.,ตรวจสอบ ทดสอบ,y
 putzen,V.,ทำความสะอาด (สิ่งของ),y
 pünktlich,Adj.,ตรงเวลา,y
+rangehen,V.,รับสาย (โทรศัพท์),y
 rasieren,V.,โกนหนวด,y
 rauchen,V.,สูบบุหรี่,y
 recht,Adj.,ขวามือ ขวา ถูกต้อง,y
@@ -478,8 +479,8 @@ reden,V.,พูด (r),y
 regelmäßig,Adj.,เป็นไปตามกฎ,y
 regnen,V.,(ฝน)ตก,y
 reich,Adj.,รวย,y
-reichen,V.,ทำให้เพียงพอ,y
-reinigen,V.,ทำความสะอาด (ขจัดคราบ เช็ดถู ล้าง ทำให้บริสุทธิ์),y
+reichen,V.,เพียงพอ,y
+reinigen,V.,ทำความสะอาด (ขจัดคราบ เช็ดถู ล้าง ทำให้บริสุทธิ์) (!p!w),y
 reinkommen,V.,เข้า<b><i><u>มา</u></i></b>ข้างใน,y
 reiten,V.,ขี่,y
 rennen,V.,วิ่ง พุ่ง ออกตัว,y
@@ -502,7 +503,9 @@ schaden,V.,ทำลาย,y
 scharf,Adj.,เผ็ด,y
 schauen,V.,มอง (!a),y
 scheinen,V.,(ดวงอาทิตย์)ส่องแสง ปรากฏ,y
+schenken,V.,ให้เป็นของขวัญ,y
 schick,Adj.,ชิค มีสไตล์,y
+schicken,V.,ส่ง (ของ ข้อความ),y
 schlafen,V.,นอนหลับ,y
 schlank,Adj.,ผอม,y
 schlecht,Adj.,แย่ ห่วย ไม่ได้เรื่อง,y
@@ -538,6 +541,7 @@ sich beeilen,V.,รีบ เร่ง,y
 sich beugen,V.,ก้มหน้า,y
 sich bewegen,V.,เคลื่อนไหว,
 sich bewerben,V.,สมัคร เข้าแข่งขัน,y
+sich entscheiden,V.,ตัดสินใจ เลือก,y
 sich entspannen,V.,ผ่อนคลาย,y
 sich freuen auf ~,V.,ตื่นเต้นกับ~ ตั้งหน้าตั้งตาคอย~,y
 sich gewöhnen an,V.,ปรับตัว ทำให้ชิน,y
@@ -553,7 +557,7 @@ sobald,Konj.,ทันทีที่ (!~f),y
 sofern,Konj.,ถ้าหาก หากว่า,y
 sofort,Adv.,ทันที (!~b),y
 sogar,Adv.,แม้แต่ กระทั่ง ก็ด้วย,y
-solange,Konj.,ในขณะที่ (~ประโยค !w),y
+solange,Konj.,ตราบเท่าที่ ตลอดเวลาที่,y
 sollen,V.,ควร,y
 somit,Adv.,ด้วยเหตุนี้ ดังนั้น,y
 sondern,Konj.,แต่ (s),y
@@ -562,7 +566,7 @@ sonst,Adv.,มิฉะนั้น ไม่งั้น (!a),y
 sowie,Konj.,อีกทั้งยัง พอ ๆ กับ,y
 sowohl ~ als auch ~,,ทั้งคู่ ทั้ง ~ และ ~,y
 sozial,Adj.,ที่เกี่ยวกับสังคม เข้าสังคมเก่ง,y
-spannen,Adj.,ที่ทำให้ลุ้น ที่น่าตื่นเต้น,y
+spannend,Adj.,ที่ทำให้ลุ้น ที่น่าตื่นเต้น (!a),y
 sparen,V.,เก็บ รักษาไว้ (en: save),y
 spazieren,V.,เดินเล่น,y
 spielen,V.,เล่น,y
@@ -582,7 +586,7 @@ sterben,V.,เสียชีวิต,y
 stets,Adv.,อย่างมั่นคงต่อเนื่อง เสมอ ๆ ไม่เปลี่ยนแปลง,y
 stolz,Adj.,ภูมิใจ,y
 stoppen,V.,หยุด (s),y
-stricken,V.,เย็บ,y
+stricken,V.,ถัก,y
 stundenlang,Adj.,นานหลายชั่วโมง,y
 stören,V.,รบกวน ขัดจังหวะ,y
 suchen,V.,หา,y
@@ -602,7 +606,7 @@ traurig,Adj.,เศร้า,y
 treffen,V.,เจอ พบ,y
 trocken,Adj.,แห้ง,y
 trotz,Präp.,แม้ว่า (+ คำนาม),y
-trotzdem,Adv.,ถึงอย่างนั้น แม้อย่างนั้น (!o),y
+trotzdem,Adv.,ถึงอย่างนั้น แม้อย่างนั้น (!o!d),y
 träumen,V.,ฝัน,y
 tun,V.,ทำ จัดการ เอาไป,y
 täglich,Adj.,รายวัน,y
@@ -633,7 +637,7 @@ verdienen,V.,มีรายได้,y
 verfügbar,Adj.,ที่มีอยู่ ที่จัดหาให้ได้ (en: available),y
 vergangen,Adj.,ที่เป็นอดีต,y
 vergessen,V.,ลืม,y
-vergleichnen,V.,เปรียบเทียบ,y
+vergleichen,V.,เปรียบเทียบ,y
 verheiraten,V.,แต่งงาน (v),y
 verheiratet,Adj.,สมรส(แล้ว),y
 verkaufen,V.,ขาย,y
@@ -661,7 +665,7 @@ vor allem,,โดยเฉพาะอย่างยิ่ง (va),y
 vorbei,Adv.,จบแล้ว เป็นอดีตไปแล้ว,y
 vorbereiten,V.,เตรียมตัว,y
 vorhaben,V.,มีแผน,y
-vorher,Adv.,ล่วงหน้า,y
+vorher,Adv.,ก่อนหน้านั้น ล่วงหน้า,y
 vorlesen,V.,อ่านให้ฟัง,y
 vormittags,Adv.,ตอนสาย,y
 vorne,Adv.,ต่อหน้า ด้านหน้า (!g),y
@@ -731,7 +735,7 @@ zu sein,V.,ปิดอยู่ (ไม่ใช้ไฟฟ้า),y
 zu ~ gratulieren,V.,เฉลิมฉลองเนื่องในโอกาส ~,y
 zubereiten,V.,เตรียม (อาหาร),y
 zuerst,Adv.,…ก่อนอื่น อันดับแรก,y
-zufrieden,Adj.,เป็นที่น่าพอใจ,y
+zufrieden,Adj.,พอใจ,y
 zufällig,Adj.,ที่บังเอิญ,y
 zuhören,V.,ฟัง,y
 zuletzt,Ad.,มาเป็นอันดับสุดท้าย ท้ายสุด,y

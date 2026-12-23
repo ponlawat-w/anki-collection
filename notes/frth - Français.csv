@@ -6,6 +6,7 @@ français,thaïlandais,Add Reverse
 (f.) l'abeille,ผึ้ง,y
 (f.) l'araignée,แมงมุม,y
 (f.) l'armoire,ตู้เสื้อผ้า,y
+(f.) l'assiette,จาน,y
 (f.) l'avocate,ทนายความ (ญ),y
 (f.) l'eau,น้ำ,y
 (f.) l'entreprise,บริษัท ธุรกิจ,y
@@ -53,15 +54,15 @@ ajouter,เพิ่มเข้าไป,y
 allemand,เยอรมัน,y
 aller,ไป,y
 allumer,เปิด (สวิตช์) จุดไฟ,y
-alors,งั้น ถ้างั้น ดังนั้น,y
-alors que,แม้ว่า ในขณะที่,y
+alors,งั้น ถ้างั้น ดังนั้น (!d),y
+alors que,แม้ว่า ในขณะที่ (!p),y
 amusant,ที่ตลก ที่สนุกสนาน,y
 améliorer,ทำให้ดีขึ้น,y
 américain,ที่เกี่ยวกับอเมริกา,y
 anglais,ที่เกี่ยวกับอังกฤษ,y
 appartenir,เป็นของ (เจ้าของ=กรรม),y
 appeler,เรียก,y
-apporter,หยิบไป เอาไป พกไป,y
+apporter,เอามา เอามาให้,y
 apprendre,เรียน,y
 après,หลังจาก,y
 arriver,มาถึง,y
@@ -69,7 +70,7 @@ attendre,รอ,y
 au-delà,ไกลออกไปกว่า,y
 aujourd'hui,วันนี้,y
 aussi,ด้วย เช่นกัน,y
-autant de,เยอะมาก เยอะเท่ากับ,y
+autant de,เยอะขนาดนี้ เยอะเท่ากับ,y
 autre,อื่น อันอื่น อีก,y
 avant,ก่อน,y
 avec,กับ ด้วย,y
@@ -122,7 +123,7 @@ d'abord,ก่อนอื่น,y
 danser,เต้น,y
 dehors,ข้างนอก,y
 demain,วันพรุ่งนี้,y
-depuis,จาก ตั้งแต่,y
+depuis,ตั้งแต่ จาก (เวลา),y
 dernier,สุดท้าย ล่าสุด,y
 derrière,ด้านหลัง,y
 deuxième,อันดับที่สอง (!s),y
@@ -130,10 +131,10 @@ devant,ข้างหน้า,y
 devenir,กลายเป็น,y
 devoir,ต้อง,y
 difficile,ยาก,y
-diffèrent,ที่แตกต่าง,y
+différent,ที่แตกต่าง,y
 dire,บอก กล่าว พูด,y
 dix,สิบ,y
-donc,แล้ว (es: pues),y
+donc,แล้ว ดังนั้น (!a) (es: pues),y
 donner,ให้,y
 dormir,หลับ,y
 doux,หวาน นุ่ม สุภาพ,y
@@ -150,7 +151,7 @@ entendre,ได้ยิน,y
 entier,ทั้งชิ้น ทั้งอัน,y
 entre,ระหว่าง,y
 entrer,เข้า,y
-envers,ต่อหน้า กับ,y
+envers,ต่อ กับ (ท่าที),y
 espagnol,ที่เกี่ยวกับสเปน,y
 européen,ที่เกี่ยวกับยุโรป,y
 facile,ง่าย (!s),y
@@ -191,6 +192,7 @@ la Chine,ประเทศจีน,y
 la Suisse,สวิตเซอร์แลนด์,y
 la baguette,ขนมปังบาเกต์,y
 la baleine,ปลาวาฬ,y
+la banane,กล้วย,y
 la banque,ธนาคาร,y
 la bière,เบียร์,y
 la boisson,เครื่องดื่ม,y
@@ -219,12 +221,12 @@ la faim,ความหิว,y
 la famille,ครอบครัว,y
 la farine,แป้ง,y
 la femme,ผู้หญิง,y
+la fenêtre,หน้าต่าง,y
 la fille,เด็กผู้หญิง,y
 la fleur,ดอกไม้,y
 la fourchette,ส้อม,y
 la fourmi,มด,y
 la fraise,สตรอว์เบอร์รี,y
-la fênetre,หน้าต่าง,y
 la fête,งานเลี้ยง ปาร์ตี้,y
 la gare,สถานี,y
 la glace,ไอศกรีม,y
@@ -288,7 +290,6 @@ large,กว้าง,y
 laver,ล้าง ซัก,y
 le Canada,ประเทศแคนาดา,y
 le Japon,ประเทศญี่ปุ่น,y
-le banane,กล้วย,y
 le basket,บาสเกตบอล,y
 le bateau,เรือ,y
 le besoin,ความจำเป็น,y
@@ -312,7 +313,7 @@ le choix,ทางเลือก การตัดสินใจ,y
 le cinéma,โรงภาพยนตร์,y
 le citron,มะนาว,y
 le cochon,หมู (ตัว),y
-le collège,สถาบัน วิทยาลัย โรงเรียน,y
+le collège,โรงเรียนมัธยมต้น,y
 le copain,แฟน (ช),y
 le costume,ชุดสูท,y
 le cours,หลักสูตร ชั้นเรียน วิชาเรียน,y
@@ -320,7 +321,7 @@ le cousin,ลูกพี่ลูกน้อง,y
 le couteau,มีด,y
 le dauphin,ปลาโลมา,y
 le docteur,หมอ,y
-le dommage,ความเสียหาย,y
+le dommage,ความเสียหาย / ความน่าเสียดาย,y
 le dîner,อาหารเย็น,y
 le fils,ลูกชาย,y
 le foot,ฟุตบอล (สั้น),y
@@ -337,7 +338,7 @@ le haricot,ถั่วแขก,y
 le jardin,สวน,y
 le jean,กางเกงยีน,y
 le jeu,เกม,y
-le joueur,ผู้เล่น นักกีฬา,y
+le joueur,ผู้เล่น นักกีฬา (ช),y
 le jour,วัน,y
 le journal,หนังสือพิมพ์,y
 le jus,น้ำผลไม้,y
@@ -359,7 +360,7 @@ le menu,เมนู,y
 le modèle,นายแบบ โมเดล,y
 le mot,คำ คำพูด คำศัพท์,y
 le mécanicien,ช่างเครื่อง ช่างซ่อมรถ,y
-le métier,งาน ผลงาน ประสบการณ์,y
+le métier,อาชีพ,y
 le neveu,หลาน (ของลุงป้าน้าอา),y
 le nom,ชื่อ,y
 le pain,ขนมปัง,y
@@ -419,7 +420,7 @@ liquide,ที่เป็นของเหลว,y
 lire,อ่าน,y
 loin,ไกล,y
 long,ยาว,y
-lorsque,เมื่อ ถ้า ตอนที่ (!q),y
+lorsque,เมื่อ ตอนที่ (!q),y
 lourd,หนัก,y
 là-bas,แถวนั้น ตรงนั้น,y
 léger,เบา,y
@@ -431,7 +432,7 @@ marcher,เดิน,y
 marocain,ที่เกี่ยวกับโมรอกโก,y
 marron,สีน้ำตาล,y
 mauvais,แย่ ผิด เลว,y
-mettre,ใส่ สวม,y
+mettre,ใส่ สวม (!p),y
 mexicain,ที่เกี่ยวกับเม็กซิโก,y
 mince,ผอม แย่ จน โอ้ไม่,y
 montrer,แสดง โชว์ เอาให้ดู,y
@@ -451,6 +452,7 @@ nouveau / nouvel,ใหม่ (ช),y
 nouvelle,ใหม่ (ญ),y
 nu,ที่เปลือย,y
 nul,ไร้ค่า ว่างเปล่า แย่,y
+occupé,ยุ่ง ไม่ว่าง,y
 offrir,ให้เป็นของขวัญ เสนอให้,y
 on,ใครบางคน พวกเรา,y
 orange,สีส้ม,y
@@ -467,7 +469,7 @@ partir,ออกไป ออกจาก,y
 pas du tout,ไม่เลย,y
 pauvre,ยากจน,y
 payer,จ่าย,y
-pendant que,ในช่วง ในขณะที่,y
+pendant que,ในช่วง ในขณะที่ (!a),y
 perdre,สูญเสีย ทำหาย,y
 perdu,หลง หลงทาง,y
 petit,เล็ก,y
@@ -475,10 +477,10 @@ peut-être,บางที อาจจะ,y
 photographier,ถ่ายรูป,y
 pleuvoir,ฝนตก,y
 plus,มากกว่า,y
-plusiers,หลากหลาย เยอะ,y
+plusieurs,หลากหลาย เยอะ,y
 populaire,มีชื่อเสียง,y
-porter,สวม ใส่ พก แบก หาม,y
-poser,วาง เอาไว้,y
+porter,สวม ใส่ พก แบก หาม (!m),y
+poser,วาง เอาไว้ (!m),y
 posséder,เป็นเจ้าของ (เจ้าของ=ประธาน),y
 pourquoi,ทำไม,y
 pouvoir,สามารถ,y

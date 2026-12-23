@@ -54,7 +54,7 @@ das Datum,Datum,die Daten,วันที่,y
 das Denkmal,Denkmal,die Denkmäler,อนุสาวรีย์ รูปปั้น,y
 das Dokument,Dokument,die Dokumente,เอกสาร (!B),y
 das Doppelzimmer,,,ห้องเตียงคู่,y
-das Dorf,Dorf,die Dörfer,เมือง (d),y
+das Dorf,Dorf,die Dörfer,หมู่บ้าน (!O),y
 das Ei,Ei,die Eier,ไข่,y
 das Einfamilienhaus,,,บ้านอยู่หนึ่งครอบครัว,y
 das Einkaufszentrum,,,ศูนย์การค้า ห้างสรรพสินค้า (!h),y
@@ -64,7 +64,7 @@ das Erdbeben,Erdbeben,die Erdbeben,แผ่นดินไหว,y
 das Erdgeschoss,,,ชั้นล่าง (ชั้นหนึ่ง),y
 das Essen,Essen,die Essen,อาหาร,y
 das Esszimmer,,,ห้องรับประทานอาหาร,y
-das Fach,Fach,die Fächer,วิชา,y
+das Fach,Fach,die Fächer,วิชา / ชั้น ช่อง (ในตู้),y
 das Fahrrad,Fahrrad,die Fahrräder,รถจักรยาน,y
 das Fahrzeug,,,ยานพาหนะ,y
 das Fenster,Fenster,,หน้าต่าง,y
@@ -129,7 +129,6 @@ das Huhn,Huhn,die Hühner,ไก่ตัวเมีย,y
 das Hähnchen,Hähnchen,die Hähnchen,ไก่ เนื้อไก่,y
 das Häschen,Häschen,die Häschen,ลูกกระต่าย,y
 das Häuschen,,,กระท่อม บ้านหลังเล็ก ๆ,y
-das Imbiss,Imbiss,die Imbisse,แผงขายอาหาร ร้านอาหารเล็ก ๆ,y
 das Innere,Innere,die Inneren,ภายใน,y
 das Insekt,Insekt,die Insekten,แมลง,y
 das Interesse,Interesse,die Interessen,ความสนใจ,y
@@ -148,7 +147,7 @@ das Klima,Klima,die Klimata,สภาพอากาศ (!W),y
 das Klo,Klo,die Klos,ชักโครก,y
 das Knie,Knie,die Knie,หัวเข่า,y
 das Konto,Konto,die Kontos,บัญชี,y
-das Korn,Korn,die Körner,ข้าวโพด,y
+das Korn,Korn,die Körner,เมล็ดข้าว ธัญพืช,y
 das Krankenhaus,,,โรงพยาบาล,y
 das Lachssteak,Lachssteak,die Lachssteaks,สเต็กปลาแซลมอน,y
 das Ladegerät,,,สายชาร์จ ที่ชาร์จแบตเตอรี,y
@@ -180,7 +179,7 @@ das Museum,Museum,die Museen,พิพิธภัณฑ์,y
 das Möbel,Möbel,die Möbel,เฟอร์นิเจอร์,y
 das Müsli,Müsli,die Müslis,ซีเรียล (อาหารเช้า),y
 das Nickerchen,,,การงีบหลับ,y
-das Obst,Obst,die Obst,ผลไม้ (O),y
+das Obst,Obst,,ผลไม้ (O),y
 das Ohr,Ohr,die Ohren,หู,y
 das Opfer,Opfer,die Opfer,ผู้ประสบภัย เหยื่อ,y
 das Paar,Paar,die Paare,คู่,y
@@ -227,7 +226,7 @@ das Souvenir,Souvenir,die Souvenires,ของฝาก,y
 das Spaghetti,Spaghetti,,สปาเกตตี,y
 das Spielzeug,Spielzeug,die Spielzeuge,ของเล่น (Sz),y
 das Stadion,Stadion,die Stadien,สเตเดียม,y
-das Stadtviertel,,,ละแวก ย่าน หมู่บ้าน (เล็ก),y
+das Stadtviertel,,,ละแวก ย่าน (เล็ก),y
 das Stadtzentrum,,,ใจกลางเมือง,y
 das Steak,Steak,die Steaks,สเต็ก,y
 das Streichholz,Streichholz,die Streichhölzer,ไม้ขีดไฟ,y
@@ -249,7 +248,7 @@ das Tuch,Tuch,die Tücher,ผ้า,y
 das Turnen,Turnen,,วิชาพละ,y
 das Ufer,Ufer,die Ufer,ตลิ่ง,y
 das Verbot,Verbot,die Verbote,การห้าม,y
-das Verhältnis,Verhältnis,die Verhältnisse,อัตราส่วน ความสัมพันธ์ (เชิงปริมาณ) ปฏิสัมพันธ์,y
+das Verhältnis,Verhältnis,die Verhältnisse,อัตราส่วน ความสัมพันธ์ (เชิงปริมาณ),y
 das Verständnis,Verständnis,die Verständnisse,ความเข้าใจ,y
 das Viertel,Viertel,die Viertel,หนึ่งในสี่,y
 das Visum,Visum,die Visa,วีซ่า,y
@@ -312,11 +311,11 @@ der Bescheid,Bescheid,die Bescheide,การแจ้งเตือน กา�
 der Besen,Besen,die Besen,ไม้กวาด,y
 der Besitzer,Besitzer,die Besitzer,เจ้าของ,y
 der Besuch,Besuch,die Besuche,การเยี่ยม,y
-der Betreiber,,,ผู้ควบคุม ผู้ปฏิบัติการ,y
+der Betreiber,,,ผู้ดำเนินกิจการ ผู้ให้บริการ,y
 der Bettbezug,Bettbezug,die Bettbezüge,ผ้าปูเตียง (!~l),y
 der Bewohner,Bewohner,,ผู้อยู่อาศัย,y
 der Bezirk,Bezirk,die Bezirke,ย่าน เขต ตำบล (กลาง),y
-der Bezug,Bezug,die Bezüge,ผ้าคลุม,y
+der Bezug,Bezug,die Bezüge,ปลอก ผ้าหุ้ม,y
 der Bilderrahmen,Bilderrahmen,die Bilderrahmen,กรอบรูป,y
 der Bioladen,,,ร้านขายผลิตภัณฑ์เพื่อสุขภาพ ออร์แกนิก,y
 der Blattsalat,,,สลัดใบเขียว,y
@@ -350,16 +349,16 @@ der Dolmetscher,Dolmetscher,,ล่าม (อาชีพ),y
 der Dom,Dom,die Dome,โบสถ์ใหญ่ (คาธีดรัล),y
 der Donnerstag,,,วันพฤหัสบดี,y
 der Drachen,Drachen,die Drachen,ว่าว มังกร,die Drachen
-der Drucker,Drucker,die Drücker,เครื่องพิมพ์,y
+der Drucker,Drucker,die Drucker,เครื่องพิมพ์,y
 der Durchfall,Durchfall,,ท้องเสีย,y
 der Durst,Durst,,ความกระหายน้ำ,y
 der Ehemann,,,สามี,y
-der Eindruck,Eindruck,die Eindrucke,ความประทับใจ,y
+der Eindruck,Eindruck,die Eindrücke,ความประทับใจ,y
 der Eingang,Eingang,die Eingänge,ทางเข้า,y
 der Elektriker,Elektriker,die Elektriker,ช่างไฟฟ้า,y
 der Enkel,Enkel,die Enkel,หลานชายของปู่ย่าตายาย,y
 der Erfolg,Erfolg,die Erfolge,ความสำเร็จ,y
-der Ernst,Ernst,die Ernste,ความจริงจัง,y
+der Ernst,Ernst,,ความจริงจัง,y
 der Erwachsener,Erwachsener,die Erwachsenen,ผู้ใหญ่,y
 der Fachmann,,,ผู้เชี่ยวชาญ,y
 der Fahrer,Fahrer,,พนักงานขับรถ คนขับรถ,y
@@ -419,6 +418,7 @@ der Hund,Hund,die Hunde,สุนัข,y
 der Hunger,Hunger,,ความหิว,y
 der Husten,Husten,,อาการไอ,y
 der Hut,Hut,die Hüter,หมวก (ปีกรอบ),y
+der Imbiss,Imbiss,die Imbisse,แผงขายอาหาร ร้านอาหารเล็ก ๆ,y
 der Ingenieur,Ingenieur,,วิศวกร,y
 der Ingwer,Ingwer,die Ingwer,ขิง,y
 der Januar,Januar,,มกราคม,y
@@ -551,7 +551,7 @@ der Redakteur,,,บรรณาธิการ,y
 der Regen,Regen,die Regen,ฝน,y
 der Regenschirm,,,ร่มกันฝน,y
 der Reifen,Reifen,die Reifen,ยางรถ,y
-der Reis,Reis,die Reises,ข้าว,y
+der Reis,Reis,,ข้าว,y
 der Reiseführer,,,หนังสือนำเที่ยว,y
 der Rentner,,,คนที่เกษียณแล้ว,y
 der Rettungsschwimmer,,,ยามชายฝั่ง,y
@@ -706,7 +706,7 @@ die Aufenthaltserlaubnis,,,การอนุญาตให้พักอา�
 die Aufgabe,Aufgabe,die Aufgaben,งาน หน้าที่ ภาระ,y
 die Augenfarbe,Augenfarbe,,สีของดวงตา,y
 die Ausbildung,,die Ausbildungen,การฝึกงาน (!P),y
-die Ausstellung,,,มหกรรม งานแสดง แฟร์,y
+die Ausstellung,,,นิทรรศการ งานแสดง,y
 die Badewanne,Badewanne,die Badewannen,อ่างอาบน้ำ,y
 die Bahn,Bahn,die Bahnen,รถไฟ (!Z),y
 die Banane,Banane,die Bananen,กล้วย,y
@@ -745,7 +745,7 @@ die Dame,Dame,die Damen,สุภาพสตรี คุณผู้หญิ�
 die Daten,,,ข้อมูล,y
 die Dauer,Dauer,,ระยะเวลา (!P!~r),y
 die Decke,Decke,die Decken,ผ้าห่ม เพดาน,y
-die Dienstleitung,,,งานบริการ การบริการ,y
+die Dienstleistung,,,งานบริการ การบริการ (!S),y
 die Digitaluhr,Digitaluhr,die Digitaluhren,นาฬิกาดิจิตัล,y
 die Disko,Disko,die Diskos,ดิสโก,y
 die Diät,Diät,die Diäten,การไดเอ็ต,y
@@ -753,7 +753,7 @@ die Dose,Dose,die Dosen,ที่บรรจุ (D),y
 die Drogerie,Drogerie,die Drogerien,ร้านขายยาและของใช้ทั่วไป,y
 die Dusche,Dusche,die Duschen,ฝักบัว,y
 die E-Mail,E-Mail,die E-Mails,อีเมล,y
-die Ebene,Ebene,die Ebenen,ชั้น ระดับพื้น,y
+die Ebene,Ebene,die Ebenen,ระดับ ที่ราบ,y
 die Ecke,Ecke,die Ecken,หัวมุม,y
 die Ehe,Ehe,die Ehen,การแต่งงาน (!H),y
 die Ehefrau,,,ภรรยา,y
@@ -769,7 +769,7 @@ die Erdbeere,Erdbeere,die Erdbeeren,สตรอว์เบอร์รี,y
 die Erde,Erde,die Erden,ดิน โลก,y
 die Erinnerung,Erinnerung,die Erinnerungen,ความทรงจำ,y
 die Erlaubnis,Erlaubnis,die Erlaubnisse,การอนุญาต,y
-die Ernährung,,,สารอาหาร,y
+die Ernährung,,,โภชนาการ การกินอาหาร,y
 die Etage,Etage,die Etagen,ชั้น (E),y
 die Exportabteilung,,,แผนกส่งออก,y
 die Fahne,Fahne,die Fahnen,ธง,y
@@ -785,7 +785,7 @@ die Feuerwehr,Feuerwehr,die Feuerwehren,ดับเพลิง,y
 die Firma,Firma,die Firmen,บริษัท,y
 die Flasche,Flasche,die Flaschen,ขวด,y
 die Fliege,Fliege,die Fliegen,แมลงวัน,y
-die Fläche,Fläche,die Flächen,พื้นผิว บริเวณ,y
+die Fläche,Fläche,die Flächen,พื้นที่ พื้นผิว,y
 die Flöte,Flöte,die Flöten,ขลุ่ย,y
 die Frage,Frage,die Fragen,คำถาม ปัญหา,y
 die Frau,Frau,die Frauen,ผู้หญิง,y
@@ -795,7 +795,7 @@ die Frucht,Frucht,die Früchte,ผล (F),y
 die Führung,,,ทัวร์แบบมีไกด์,y
 die Gabel,Gabel,die Gabeln,ส้อม,y
 die Garage,Garage,die Garagen,โรงรถ,y
-die Geburt,Geburt,die Geburts,การเกิด,y
+die Geburt,Geburt,die Geburten,การเกิด,y
 die Gebühr,Gebühr,die Gebühren,ค่าธรรมเนียม ค่าบริการ,y
 die Geige,Geige,die Geigen,ไวโอลิน,y
 die Gelegenheit,Gelegenheit,die Gelegenheiten,โอกาส จังหวะที่เหมาะสม,y
@@ -1066,7 +1066,7 @@ die Uhrzeit,Uhrzeit,die Uhrzeiten,เวลา (時刻),y
 die Umgebung,,,บริเวณรอบ ๆ บริเวณที่แวดล้อม,y
 die Umwelt,Umwelt,die Umwelten,สภาพแวดล้อม สิ่งแวดล้อม,y
 die Universität,Universität,die Universitäten,มหาวิทยาลัย,y
-die Unterkunft,Unterkunft,die Unterkünfte,ที่อยู่อาศัย,y
+die Unterkunft,Unterkunft,die Unterkünfte,ที่พัก,y
 die Untersuchung,Untersuchung,die Untersuchungen,การสอบ,
 die Vase,Vase,die Vasen,แจกัน,y
 die Veranstaltung,Veranstaltung,die Veranstaltungen,งาน อีเวนต์,y

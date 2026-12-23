@@ -318,7 +318,7 @@ decisivo,ซึ่งตัดสินใจแล้ว ที่แน่น�
 defecar,ขับถ่าย,y
 deficiente,ที่ไม่เพียงพอ (!e),y
 degollar,ตัดหัว,y
-delatar,แจ้งความ ฟ้อง (!a),y
+delatar,ฟ้อง แฉ หักหลัง (!a),y
 deletrear,สะกด พูดทีละพยางค์,y
 delinear,ร่าง(ภาพวาด) ดราฟต์,y
 demorar,กินเวลา ดีเลย์ (กริยา),y
@@ -347,7 +347,7 @@ desesperante,ที่ทำให้โกรธ หงุดหงิด ท�
 desfallecer,เป็นลม หมดสติ (vi),y
 desistir,ยอมแพ้ หยุด,
 deslizante,(คุณศัพท์) ลื่น ไถล,y
-deslumbrar,ฉายแสงจ้า ทำให้ตราพร่ามัว,y
+deslumbrar,ฉายแสงจ้า ทำให้ตาพร่ามัว (!e),y
 desmayar,ตัดใจ,y
 desmayarse,เป็นลม สลบ (vr),y
 desollar,ถลกหนัง ฉีกเป็นชิ้น ๆ,y
@@ -401,7 +401,7 @@ echar una ojeada,อ่าน/ดูแบบผ่าน ๆ,y
 echar una reprimenda,ตำหนิ,
 ecuatoriono,คำคุณศัพท์ของเอกวาดอร์,y
 efervescente,ที่มีชีวิตชีวา ที่มีฟองผุด ๆ,y
-efímero,สั้น ๆ ชั่วคราว คร่าว ๆ ไม่ยั่งยืน (e),y
+efímero,สั้น ๆ ชั่วคราว ไม่ยั่งยืน (e),y
 ejemplificar,ทำให้กลายเป็นตัวอย่าง ยกตัวอย่าง แสดงให้เห็น,y
 ejercitar,ฝึก ซ้อม,
 el Amazonas,แม่น้ำอเมซอน,y
@@ -449,14 +449,14 @@ el adhesivo,สติกเกอร์ (!p),y
 el adoquín,หินกรวด,y
 el aerosol,สเปรย์ ละออง,y
 el aforo,ความจุ (!c),y
-el afán,ความปรารถนา ความกระตือรือต้น,y
+el afán,ความปรารถนา ความกระตือรือร้น,y
 el agente de tráfico,ตำรวจจราจร (โบกรถ),y
 el agua de origen,แหล่งน้ำ,y
 el aguijón,เหล็กใน ส่วนที่ใช้ต่อยของสัตว์,y
 el aguinaldo,ของขวัญปีใหม่ โบนัสสิ้นปี,y
 el agujero,รู,y
 el ahijado,ลูกเลี้ยง,y
-el ahínco,ความกระตือรือต้น,
+el ahínco,ความกระตือรือร้น,
 el ajedrez,หมากรุก,y
 el ajo puerro,กระเทียมต้น,y
 el alacrán,แมงป่อง (!e),y
@@ -743,7 +743,7 @@ el cura,บาทหลวง,y
 el cuñado,พี่เขย น้องเขย,y
 el cáncer de mama,มะเร็งเต้านม,y
 el cáñamo,กัญชง,y
-el césped,หญ้า,y
+el césped,สนามหญ้า,y
 el cómico,ดาราตลก,y
 el decano,คณบดี,y
 el dedo corazón,นิ้วกลาง,y
@@ -777,6 +777,7 @@ el diagnóstico,การวินิจฉัยโรค,y
 el diamante (de una carta),(ไพ่) ข้าวหลามตัด,y
 el difunto,ผู้วายชนม์,y
 el dinosaurio,ไดโนเสาร์,y
+el dintel,คานทับหลัง คานบนประตู/หน้าต่าง,y
 el discapacitado,ผู้พิการ,y
 el disco rayado,แผ่นสะดุด แผ่นซีดีเป็นรอย,y
 el disidente,ผู้เห็นต่าง,y
@@ -787,7 +788,6 @@ el dominio,การควบคุม (d),y
 el dorso (de la mano),หลังมือ,y
 el duelo,การไว้อาลัย (!l),y
 el déficit,การขาดทุน,y
-el egorro,ความยาก ความลำบากลำบน,
 el eje,แกน เพลา,y
 el ejecutivo,ผู้บริหาร,y
 el embalse,เขื่อน,y
@@ -801,6 +801,7 @@ el empolón,เนิร์ด,y
 el enano,คนแคระ,y
 el encantamiento,เสน่ห์ การปลุกเสก,y
 el enfoque,การเข้าใกล้ โดยวิธี (en: approach),y
+el engorro,ความยุ่งยาก เรื่องวุ่นวาย,
 el engranaje,ฟันเฟือง,y
 el ente,เอกลักษณ์ (en: entity),y
 el entierro,พิธีฝังศพ (e),y
@@ -853,7 +854,7 @@ el fajín,แถบพัน (帯),y
 el fango,โคลน เศษโคลนและสิ่งสกปรก,y
 el farmacéutico,เภสัชกร,y
 el faro,ไฟหน้ารถ,y
-el farol,โคมไฟ คบไฟ,y
+el farol,โคมไฟ,y
 el felpudo,พรมประตู,y
 el festejado,เจ้าภาพงานเลี้ยง คนที่ถูกฉลอง,y
 el firmamento,ท้องฟ้า (!c),y
@@ -920,6 +921,7 @@ el hastío,ความน่าเบื่อหน่าย,y
 el haz,มัด(ลักษณะนาม) ลำแสง,y
 el hazmerreír,สิ่งที่น่าหัวเราะ ตัวตลก,y
 el hemisferio,ซีกโลก,y
+el herbicida,ยาฆ่าหญ้า,y
 el heredero,ผู้สืบทอดมรดก,y
 el hermanastro,พี่ชายน้องชายต่างพ่อแม่,y
 el herpetólogo,ผู้เชี่ยวชาญด้านสัตว์เลื้อยคลาน/งู,y
@@ -995,7 +997,6 @@ el limbo,นรก สถานที่ที่ถูกลืม,
 el limoncillo,ตะไคร้,y
 el limpiaparabrisas,ที่ปัดน้ำฝน,y
 el lingote,แท่งโลหะ แท่งทอง,y
-el lintel,คานทับหลัง คานบนประตู/หน้าต่าง,y
 el lirio,ดอกลิลลี่,y
 el litoral,ชายฝั่ง (!c),y
 el llanto,การร้องไห้,y
@@ -1155,7 +1156,7 @@ el paso elevado,ทางยกระดับ,y
 el paso fronterizo,ด่านชายแดน,y
 el paso inferior,ทางลอด,y
 el pastel de Belém,ทาร์ตไข่,y
-el pasto,ทุ่งหญ้า ทุ่งเลี้ยงสัตว์,y
+el pasto,ทุ่งเลี้ยงสัตว์,y
 el patinaje,การเล่นสเก็ต 🛼,y
 el patinete,สกูตเตอร์ 🛴,y
 el patio,ชานบ้าน ลานบ้าน,y
@@ -1175,7 +1176,7 @@ el pellizco,การหยิก,y
 el peluquín,วิกผม (ของผู้ชาย),y
 el pelícano,นกกระทุง,y
 el pendiente,ตุ้มหู,y
-el percance,อุบัติเหตุ เหตุการณ์,
+el percance,อุบัติเหตุ เหตุไม่คาดฝัน,
 el perchero,ที่ห้อย (ข้างผนัง),y
 el perdigón,ก้อนกลม ๆ ลูกกลม ๆ,y
 el perico,นกแก้วเล็ก,y
@@ -1183,6 +1184,7 @@ el periscopio,กล้องส่องของเรือดำน้ำ,y
 el perrillo,ไกปืน,y
 el perímetro,เส้นรอบรูป (!วงกลม),y
 el pescador,ชาวประมง,y
+el pesticida,ยาฆ่าแมลง,y
 el petardo,ประทัด,y
 el petrolero,เรือบรรทุกน้ำมัน,y
 el pezón,หัวนม (!t),y
@@ -1221,8 +1223,8 @@ el portero,โกล(ตำแหน่ง) พนักงานเปิดป
 el portero automático,แผงออด (ของอพาร์ตเมนต์),y
 el postulado,ทฤษฎีบท สัจพจน์,y
 el pozo,บ่อน้ำ,y
-el prado,สนามหญ้า (๒),y
-el precipio,เหว หน้าผา,y
+el prado,ทุ่งหญ้า (๒),y
+el precipicio,เหว หน้าผา (!a),y
 el prejuicio,อคติ ความลำเอียง,y
 el preso,นักโทษ,y
 el prestigio,ชื่อเสียง เกียรติยศ,y
@@ -1390,7 +1392,7 @@ el tobillo,ข้อเท้า ตาตุ่ม,y
 el tobogán,สไลเดอร์,y
 el tocayo,คนที่มีชื่อเหมือนกัน,y
 el tocón,ตอไม้,y
-el tomo,หนังสือเล่มหนา,y
+el tomo,เล่ม (ของหนังสือชุด),y
 el topo,ตัวตุ่น,y
 el toque de queda,คำสั่งห้ามออกนอกเคหะสถาน,y
 el torneo,ทัวร์นาเมนต์,y
@@ -1434,6 +1436,7 @@ el umbral,ธรณีประตู ขอบเขต,y
 el vagabundo,คนไร้บ้าน,y
 el vaho,ลมหายใจ (!a),y
 el vaivén,การแกว่งไกวไปมา,y
+el valle,หุบเขา,y
 el varón,ตัวผู้,y
 el velatorio,พิธีเฝ้าศพ,y
 el velcro adhesivo,ตีนตุ๊กแก,y
@@ -1461,7 +1464,7 @@ el yerno,ลูกเขย,y
 el yeso,พลาสเตอร์,y
 el zapatero,ช่างรองเท้า,y
 el zodiaco,จักรราศี,y
-el zócalo,ส่วนหิน/อิฐที่ผนัง,y
+el zócalo,ฐานผนังด้านล่าง (หิน/อิฐ),y
 el Ártico,อาร์กติก (ขั้วโลกเหนือ),y
 el ámbito,สายงาน (en: field),y
 el árbitro,กรรมการ,y
@@ -1486,7 +1489,7 @@ en cuclillas,นั่งยอง,y
 en plan,ราวกับ เหมือน ในฐานะ (!c),y
 en vilo,หยุด เฝ้าคอยอย่างใจจดใจจอ ในสภาวะลุ้น การชะงัก,
 encajar,เข้าได้พอดี เสียบลงพอดี,y
-encandilar,ทำให้ตามัว ทำให้ทึ่ง,y
+encandilar,ทำให้ตามัว ทำให้ทึ่ง (!d),y
 encargarse,รับผิดชอบ ทำหน้าที่ (en: handle),y
 encasquetar,ยัดเยียด,y
 encogerse,ย่อ ยกมือไม่รู้,y
@@ -1713,7 +1716,7 @@ la amenorrea,ภาวะขาดประจำเดือน,y
 la ampolla,แผลพุพอง,y
 la angustia,ความเครียดวิตกกังวล อาการคลื่นไส้,y
 la antelación,การแจ้งให้ทราบ,y
-la antorcha,ไฟฉาย,y
+la antorcha,คบไฟ คบเพลิง,y
 la antropología,มานุษยวิทยา,y
 la apendicitis,ไส้ติ่งอักเสบ,y
 la ardilla,กระรอก,y
@@ -1741,7 +1744,7 @@ la axila,รักแร้,y
 la azafata,แอร์โฮสเตส พนักงานต้อนรับบนเครื่องบิน,y
 la azotea,ดาดฟ้า,y
 la baguete,ขนมปังบาเกต์ฝรั่งเศส,y
-la baldosa,กระเบื้อง,y
+la baldosa,กระเบื้อง (ปูพื้น),y
 la ballena,ปลาวาฬ,y
 la bandeja,ถาด,y
 la barandilla,ราวจับ,y
@@ -1787,10 +1790,11 @@ la caja de cambios manual,เกียร์ธรรมดา,y
 la cala,ส่วนเว้าของชายหาด,y
 la calabaza,ฟักทอง,y
 la calavera,หัวกะโหลก (ศิลปะ),y
+la calefacción,ระบบทำความร้อน,y
 la calima,พายุทราย เมฆหมอก ฝุ่นควัน,y
 la calle de sentido único,ถนนเดินรถทางเดียว,y
 la calle sin salida,ทางตัน,y
-la callejuela,หุบเขา ถนนแคบ ๆ,y
+la callejuela,ถนนแคบ ๆ,y
 la campana extractora,เครื่องดูดอากาศ,y
 la campanilla,ลิ้นไก่ (!u),y
 la cana,ผมหงอก (คำนาม),y
@@ -1827,8 +1831,8 @@ la cesárea,การผ่าคลอด,y
 la chambita,งานนอก งานฝิ่น (เม็กซิโก),y
 la chancla,รองเท้าแตะ,y
 la chapa,แผ่นโลหะ ฝาขวด เหรียญตรา,y
-la chatarra,เศษชิ้นส่วน เศษขยะ,
-la chicharra,จั๊กจั่น,y
+la chatarra,เศษเหล็ก เศษโลหะ,
+la chicharra / cigarra,จั๊กจั่น,y
 la chilaba,ชุดคลุมแบบโมร็อกโก,y
 la chimenea,ปล่องไฟ,y
 la chirimoya,น้อยหน่าเทศ,y
@@ -1956,7 +1960,7 @@ la estatua,รูปปั้น อนุสาวรีย์ (!ec),y
 la estatura,ความสูง (ไม่ใช่ altura),y
 la estrella de mar,ปลาดาว,y
 la estrella fugaz,ดาวตก,y
-la estufa,เตา,
+la estufa,ฮีตเตอร์แบบตั้ง (สเปน) / เตา (ละตินอเมริกา),
 la estética,สุนทรียศาสตร์,y
 la etapa,ช่วง ยุค เฟส (et),y
 la etimología,นิรุกติศาสตร์ (ศึกษาที่มาของคำ),y
@@ -2022,7 +2026,6 @@ la harina,แป้ง,y
 la hebilla,หัวเข็มขัด,y
 la hembra,ตัวเมีย,y
 la hepatitis,โรคตับอักเสบ,y
-la herbicida,ยาฆ่าหญ้า,y
 la herida,แผลบาดเจ็บ,y
 la hermanastra,พี่สาวน้องสาวต่างพ่อแม่,y
 la hermorragia nasal,เลือดกำเดา,y
@@ -2077,6 +2080,7 @@ la libreta,สมุดบันทึก,y
 la liebre,กระต่ายป่า,y
 la lima de uñas,ตะไบเล็บ,y
 la limonada,น้ำมะนาว,y
+la linterna,ไฟฉาย,y
 la litera,เตียงสองชั้น,y
 la llaga,แผลเปื่อย,y
 la llanta,ล้อรถ (เฉพาะด้านใน),y
@@ -2233,7 +2237,6 @@ la persiana,ม่านบังแดด,y
 la pesadilla,ฝันร้าย,y
 la pescadería,ร้านขายปลา,y
 la pestaña,ขนตา,y
-la pesticida,ยาฆ่าแมลง,y
 la petanca,เปตอง,y
 la pezuña,กีบม้า อุ้งเท้า,y
 la pica (de una carta),(ไพ่) โพธิ์ดำ,y
@@ -2258,7 +2261,7 @@ la plaqueta,เกล็ดเลือด,y
 la polilla,ผีเสื้อกลางคืน,y
 la porcelana,เครื่องปั้นดินเผาเคลือบ,y
 la potasa,ด่าง โพแทช,y
-la pradera,สนามหญ้า (๓),y
+la pradera,ทุ่งหญ้า (๓),y
 la premisa,สมมติฐาน,y
 la premonición,การเตือนล่วงหน้า การสังหรณ์ใจ,y
 la presa,เหยื่อ,y
@@ -2327,7 +2330,7 @@ la selva tropical,ป่าฝน ป่าดิบชื้น,y
 la senda,ทางเดินแคบ (เช่น ในเดินเขา),y
 la sepia,ปลาหมึก (s),y
 la septentrión,ทิศเหนือ (!n),y
-la sepultura,พิธีฝังศพ (s),e
+la sepultura,การฝังศพ หลุมศพ (s),e
 la sequía,ความแห้งแล้ง,y
 la serendipia,ลาภลอย การเจอโชคโดยบังเอิญ,y
 la servilleta,ผ้าเช็ดปาก,y
@@ -2401,8 +2404,8 @@ la ventisca,พายุหิมะ,y
 la verja,รั้ว,y
 la viabilidad,ความอยู่รอดได้,y
 la viga,คาน,y
-la virguería,ผลงานชิ้นเอก,y
-la virtud,ข้อเสีย,y
+la virguería,ผลงานชิ้นเอก งานที่ทำได้ประณีตมาก,y
+la virtud,คุณธรรม ข้อดี,y
 la viruela,ฝีดาษ,y
 la viscosidad,ความเหนียว ความหนืด,y
 la visera,หมวกกันแดด ปีกหมวก,y
@@ -2541,7 +2544,7 @@ oxidado,เป็นสนิม,y
 padecer,ดิ้นรน ทรมาน,y
 palidecer,กลายเป็นสีซีด,y
 palpable,จับต้องได้,y
-palpar,คลำ สัมผัสดู,y
+palpar,คลำ สัมผัสดู (!t),y
 paradójico,ซึ่งย้อนแย้ง (!pm),y
 parapetar,กำบัง หลบภัย หลบซ่อน,y
 pardo,สีน้ำตาลเทา,y
@@ -2694,7 +2697,7 @@ rogar,ร้องขอ (!p),y
 rojizo,สีแดง,
 románico,ที่เป็นแบบโรมาเนสก์,y
 roncar,กรน,y
-rozar,ถู ลูบ,y
+rozar,ถู ลูบ เฉียด แตะเบา ๆ,y
 rubio,(ผม)สีทอง บลอนด์,y
 rugir,คำราม เบิ้นรถ,y
 rugoso,ที่ขรุขระ,y
@@ -2738,7 +2741,7 @@ sirio,คุณศัพท์ของซีเรีย,y
 sobrecoger,ทำให้สะดุ้ง ทำให้กลัว,
 sobresalir,ยื่นออก โผล่ออก โดดเด่น แตกต่าง (!a),y
 sofocar,ทำให้หายใจไม่ออก (!a),y
-solemne,เคร่งขึม ขึงขัง,
+solemne,เคร่งขรึม ขึงขัง,
 solidario,มีน้ำใจ ชอบช่วยเหลือ (s),y
 sollozar,สะอึกสะอื้น,y
 someter,ปราบ ทำให้อ่อนลง จัดการ กำราบ,y
@@ -2760,7 +2763,7 @@ suministrar,จัดหาให้ อุปทาน (s),"y "
 sumo,ที่ถึงขีดสุด ที่สุด (!e),y
 superficial,ที่ผิวเผิน ที่อยู่พื้นผิว ตื้น,y
 sureño,เกี่ยวกับทิศใต้,y
-sursurrar,กระซิบ,y
+susurrar,กระซิบ,y
 sutil,อ่อนโยน บาง ผอม ละเอียด ฉลาดหลักแหลม,y
 tacaño,ขี้เหนียว,
 taciturno,เงียบขรึม,y
@@ -2770,7 +2773,7 @@ talar,ตัด โค่น (ต้นไม้),y
 tallar,แกะสลัก ตัด วัดระยะ,y
 tambalearse,เดินเซ เดินสะดุด กะเผลก,y
 tangible,ชัดเจน จับต้องได้,
-tantear,คลำหา ประเมินดู,y
+tantear,คลำหา ประเมินดู (!p),y
 tararear,ฮัมเพลง (ร้องเพลงเป็นทำนองในลำคอ),y
 tartamudear,พูดติดอ่าง,y
 teclear,พิมพ์ พิมพ์ดีด,y

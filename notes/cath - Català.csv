@@ -29,6 +29,7 @@ català valencià,tailandés,Add Reverse
 (f.) l'enginyeria,วิศวกรรมศาสตร์,y
 (f.) l'enveja,ความอิจฉา,y
 (f.) l'escala,บันได,y
+(f.) l'escalfor,ไออุ่น ความร้อนของร่างกาย,y
 (f.) l'escola,โรงเรียน (e),y
 (f.) l'escombra,ไม้กวาด (กาตาลุญญา),y
 (f.) l'escopinya,หอยแครง,y
@@ -44,7 +45,6 @@ català valencià,tailandés,Add Reverse
 (f.) l'esquina,หัวมุม,y
 (f.) l'estació,สถานีรถไฟ,y
 (f.) l'estona,ช่วงเวลาสั้น ๆ (es: rato),y
-(f.) l'estovalla,ผ้าปูโต๊ะ,y
 (f.) l'euga,ม้าตัวเมีย,y
 (f.) l'hostessa,แอร์โฮสเตส,y
 (f.) l'illa,เกาะ,y
@@ -114,10 +114,9 @@ català valencià,tailandés,Add Reverse
 (m.) l'enemic,ศัตรู,y
 (m.) l'enginyer,วิศวกร (ช),y
 (m.) l'equip,ทีม,y
-(m.) l'esbufec,การถอนหายใจ,y
+(m.) l'esbufec,การหอบ,y
 (m.) l'escac,หมากรุก,y
-(m.) l'escalfament,วอร์มร่างกาย ความร้อน,y
-(m.) l'escalfor,ตัวร้อน ความร้อนของร่างกาย,y
+(m.) l'escalfament,การวอร์มร่างกาย การทำให้ร้อนขึ้น,y
 (m.) l'escocell,หลุมปลูกต้นไม้บนทางเท้า,y
 (m.) l'escriptor,นักเขียนผู้ชาย,y
 (m.) l'escriptori,โต๊ะเขียนหนังสือ,y
@@ -141,6 +140,7 @@ català valencià,tailandés,Add Reverse
 (m.) l'home,ผู้ชาย,y
 (m.) l'hort,สวนผักผลไม้ในบ้าน,y
 (m.) l'hoste,สจ๊วต,y
+(m.) l'ingrés,รายได้,y
 (m.) l'ioga,โยคะ,y
 (m.) l'objecte,วัตถุ,y
 (m.) l'obrer,คนงานผู้ชาย,y
@@ -242,7 +242,7 @@ arreu,ทั่วทุกที่,y
 arribar,ไปถึง (กริยา),y
 arrissat,(ผม) หยักศก,y
 arromangar-se,เลิกแขนเสื้อ,y
-arrossegar,กระชาก,y
+arrossegar,ลาก,y
 arrufar el nas,ทำจมูกย่น ยกจมูกขึ้น,y
 arruixar,ฉีด สาด โปรย,y
 arrunsar,ย่อลง ทำให้หดลง,y
@@ -343,11 +343,11 @@ donar un colp d'ull,อ่านผ่าน ๆ ดูไว ๆ,y
 donar un colp de mà,(ยื่นมือ)เข้าไปช่วยเหลือ,y
 doncs,ก็ แล้ว (es: pues),y
 dreçar,ยกขึ้น ทำให้ตั้งขึ้น ดัดขึ้น,y
-dubtar,สงสัย,y
+dubtar,สงสัย ไม่แน่ใจ (!s),y
 egoist,เห็นแก่ตัว,y
 eixe,สิ่งนั้น (eso/ese),y
 eixir,ออก จาก,y
-eixugar,เช็ดให้แห้ง สะบัดให้แห้ง ทำให้แห้ง,y
+eixugar,เช็ดให้แห้ง สะบัดให้แห้ง (!a),y
 el Nadal,คริสต์มาส,y
 el ball,การเต้นรำ (!d),y
 el banc,ธนาคาร,y
@@ -379,7 +379,7 @@ el cafè,กาแฟ,y
 el caixer,แคชเชียร์ผู้ชาย,y
 el calaix,ลิ้นชัก,y
 el calcetí,ถุงเท้า (วาเลนเซีย),y
-el calfred,การตัวสั่น,y
+el calfred,อาการหนาวสั่น,y
 el camal,ขา (กางเกง),y
 el cambrer,บริกรผู้ชาย,y
 el camió,รถบรรทุก,y
@@ -536,7 +536,6 @@ el grec,ภาษากรีก / คนกรีก (ช),y
 el idioma,ภาษา (i),y
 el indret,สถานที่,
 el infermer,บุรุษพยาบาล,y
-el ingrés,รายได้,y
 el iogurt,โยเกิร์ต,y
 el italià,ภาษาอิตาลี / คนอิตาลี (ช),y
 el japonés,ภาษาญี่ปุ่น / คนญี่ปุ่น (ช),y
@@ -786,7 +785,7 @@ entristir,ทำให้เศร้า,y
 enverinar,วางยาพิษ,y
 equivocar-se,ทำผิดพลาด,y
 esbossar,สเก็ตช์ภาพ,y
-esbufegar,ถอนหายใจ,y
+esbufegar,หอบ หายใจหอบ (!b),y
 esclatar,ระเบิด บาน,y
 esclatar a riure,หัวเราะออกมาอย่างดัง,y
 escoltar,ฟัง,y
@@ -1157,7 +1156,7 @@ la trobada,การพบเจอ,y
 la truita,ตอร์ติยา,y
 la unitat,ความเป็นหนึ่งเดียว ความสามัคคี,y
 la universitat,มหาวิทยาลัย,y
-la vacança,การพักร้อน,y
+la vacança,ตำแหน่งว่าง,y
 la venda,การขาย,y
 la venjança,การแก้แค้น,y
 la vesprada,ตอนบ่าย,y
@@ -1175,6 +1174,7 @@ lent,ช้า,y
 les ceres,สีเทียน,y
 les ciències naturals,วิทยาศาสตร์ธรรมชาติ,y
 les crispetes,ป๊อปคอร์น,y
+les estovalles,ผ้าปูโต๊ะ,y
 les golfes,ห้องใต้หลังคา,y
 les llengües,วิชาภาษา,y
 les matemàtiques,คณิตศาสตร์,y
@@ -1182,6 +1182,7 @@ les sabates,รองเท้า,y
 les sandàlies,รองเท้าแตะ (สำหรับใส่ออกไปข้างนอก),y
 les tisores,กรรไกร,y
 les ulleres,แว่นตา เลนส์,y
+les vacances,การพักร้อน,y
 llançar,ขว้าง โยน (!r),y
 llarg,ยาว,y
 llavar,ล้าง,y
@@ -1252,12 +1253,12 @@ permetre,อนุญาต,y
 pertànyer,เป็นของ,y
 pesar,ชั่งน้ำหนัก,y
 pessimist,มองโลกในแง่ลบ,y
-petar,ทำเสียงกระทบ สั่น ปากสั่น,y
+petar,ทำเสียงกระทบ ปากสั่น,y
 petit,เล็ก (p),y
 picar l'ullet,ขยิบตา,y
 pitjar,เหยียบ เน้น ย้ำ,y
 pitjor,แย่กว่า,y
-pla,เพียงพอ เหมาะสม,y
+pla,จริง ๆ แน่ ๆ (คำเน้น),y
 ple,เต็ม,y
 plorar,ร้องไห้,y
 ploure,(ฝน)ตก,y
@@ -1284,12 +1285,13 @@ qui,ใคร,y
 rai,ไม่สำคัญ ดีแล้ว พอแล้ว ไม่มีปัญหา,y
 raspallar,แปรง ถู (๓),y
 reballar,เขวี้ยง ขว้าง (!ll),y
+rebentar,ทำให้เหนื่อยมาก หมดแรง (!e),y
 rebre,รับ ได้รับ,y
 rebutjar,ปฏิเสธ,y
 recentment,เร็ว ๆ นี้ ช่วงหลัง ๆ นี้,y
 redó,กลม เป็นรูปวงกลม เป็นทรงกลม,y
 refredar-se,เป็นหวัด,y
-refregar,ถู ไถล ลูบ,y
+refregar,ถูซ้ำ ๆ ขัดถู,y
 regatejar,ต่อรองราคา,y
 relaxar-se,พักผ่อน,y
 religiós,ที่เคร่งศาสนา,y
@@ -1297,7 +1299,6 @@ renegar,สบถ,y
 rentar,แปรง ขัด (๒) (กริยา),y
 rentar-se les dents,แปรงฟัน,y
 respondre,ตอบ,y
-reventar,ทำให้เหนื่อยมาก หมดแรง (!e),y
 riure,หัวเราะ,y
 roig,สีแดง (!v),y
 ros,(ผม) สีทอง บลอนด์,y

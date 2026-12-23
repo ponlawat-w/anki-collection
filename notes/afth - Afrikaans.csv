@@ -1,19 +1,26 @@
 Afrikaans,Thaise,Add Reverse
+Dinsdag,วันอังคาร,y
+Donderdag,วันพฤหัสบดี,y
 Duits,ภาษาเยอรมัน,y
 Engels,ภาษาอังกฤษ,y
-Franse,ภาษาฝรั่งเศส,y
+Frans,ภาษาฝรั่งเศส,y
 Italiaans,ภาษาอิตาลี,y
+Maandag,วันจันทร์,y
+Saterdag,วันเสาร์,y
 Sjina,ประเทศจีน,y
+Sondag,วันอาทิตย์,y
 Spaans,ภาษาสเปน,y
-Suid Afrika,แอฟริกาใต้,y
+Suid-Afrika,แอฟริกาใต้,y
+Vrydag,วันศุกร์,y
+Woensdag,วันพุธ,y
 aand,ตอนเย็น,y
-aangename,ยินดี (!p),y
+aangenaam,ยินดี (!p),y
 agt,แปด,y
 almal,ทุกคน,y
 appel,แอปเปิล,y
 asseblief,ได้โปรด,y
 babalas,เมาค้าง,y
-ball,ลูกบอล,y
+bal,ลูกบอล,y
 bed,เตียง,y
 beer,หมี,y
 begin,เริ่ม,y
@@ -34,11 +41,9 @@ dae,วัน (พหูพจน์),y
 dag,วัน,y
 dertien,สิบสาม,y
 dertig,สามสิบ,y
-dinsdag,วันอังคาร,y
 dit,มัน สิ่งนี้,y
 doen,ทำ,y
-donderdag,วันพฤหัสบดี,y
-doos,คนเลว คนไม่ดี,y
+doos,คนเลว คนไม่ดี (หยาบ),y
 drie,สาม,y
 drink,ดื่ม,y
 dronk,เมา,y
@@ -54,13 +59,13 @@ gedurende,ในขณะ ระหว่าง,y
 gee,ให้,y
 geel,สีเหลือง,y
 geluid,เสียง,y
-genug,เพียงพอ พอแล้ว,y
+genoeg,เพียงพอ พอแล้ว,y
 gesuip,เมามาก,y
 gister,เมื่อวาน,y
+glas,แก้ว,y
 glase,แก้ว (พหูพจน์),y
-glass,แก้ว,y
 goed,ดี,y
-graag,อยาก (คำช่วย),y
+graag,ยินดีที่จะ~ (de: gern),y
 groen,สีเขียว,y
 haai,ฉลาม,y
 haar,เขา (ญ.กรรม) / ของเขา (ญ),y
@@ -72,14 +77,14 @@ hom,เขา (ช.กรรม),y
 hond,สุนัข,y
 honderd,หนึ่งร้อย,y
 hondjie,ลูกหมา หมาตัวเล็ก,y
-hospital,โรงพยาบาล,y
+hospitaal,โรงพยาบาล,y
 huis,บ้าน,y
 hulle,พวกเขา พวกมัน,y
 hy,เขา (ช),y
 hê,มี,y
 item,สิ่งของ,y
 jaar,ปี,y
-jammer,รู้สิกผิด ขอโทษ,y
+jammer,รู้สึกผิด ขอโทษ,y
 jou,ของเธอ,y
 julle,พวกเธอ,y
 julle se,ของพวกเธอ,y
@@ -99,11 +104,11 @@ komkommer,แตงกวา,y
 kos,มีราคา,y
 krag,แรง กำลัง พลัง ความแข็งแรง,y
 kreef,กุ้งมังกร,y
-laas,ล่าสุด (!v),y
+laas,ครั้งล่าสุด,y
+leer,เรียน (!s),y
 lees,อ่าน,y
 leeu,สิงโต,y
 luitjie,การโทรหา,y
-maandag,วันจันทร์,y
 maar,แต่,y
 man,ผู้ชาย,y
 meisie,เด็กผู้หญิง,y
@@ -129,10 +134,10 @@ olifant,ช้าง,y
 om,เวลา ณ เวลา ตอน~โมง,y
 ons,พวกเรา,y
 oor,หู หลังจาก,y
-oppad,ระหว่างทาง กำลังเดินทาง,y
+op pad,ระหว่างทาง กำลังเดินทาง,y
 oranje,สีส้ม,y
 oud,แก่,y
-ouer,พ่อแม่,y
+ouer,พ่อ/แม่,y
 pampoen,ฟักทอง,y
 perd,ม้า,y
 pienk,สีชมพู,y
@@ -141,27 +146,25 @@ praat,พูด (!s),y
 presies,ใช่เลย ความแม่นยำ,y
 pyn,ความเจ็บปวด,y
 pynappel,สับปะรด,y
-reis,เที่ยว,y
+regtig,จริง ๆ,y
+reis,เดินทาง เที่ยว / ทริป,y
 rooi,สีแดง,y
 rooiwyn,ไวน์แดง,y
 rustig,เงียบ สงบ,y
 rys,ข้าว,y
-rêgtig,เป็นความจริง ถูกต้อง,y
 saam,ด้วยกันกับ,y
 sal,จะ,y
-saterdag,วันเสาร์,y
 ses,หก,y
 sewe,เจ็ด,y
-sien,ดู,y
+sien,เห็น,y
 sjokolade,ช็อกโกแลต,y
-soek,อยากได้,y
+soek,หา / อยากได้,y
 soen,จูบ,y
 soentjie,หอมแก้ม,y
 sokker,ฟุตบอล,y
-sondag,วันอาทิตย์,y
-spiel,เล่น,y
+speel,เล่น,y
 spyskaart,เมนูอาหาร,y
-studeer,เรียน,y
+studeer,เรียน (!l),y
 stuk,ชิ้น,y
 stukke,ชิ้น (พหูพจน์),y
 suster,พี่สาว / น้องสาว,y
@@ -185,12 +188,11 @@ van,จาก นามสกุล,y
 vanaand,คืนนี้,y
 vandag,วันนี้,y
 veertien,สิบสี่,y
-verlese,ล่าสุด (!l),y
+verlede,ที่แล้ว (สัปดาห์ เดือน ปี),y
 vier,สี่,y
 vliegtuig,เครื่องบิน,y
 vriend,เพื่อน,y
 vrou,ผู้หญิง,y
-vrydag,วันศุกร์,y
 vyf,ห้า,y
 waar,ที่ไหน,y
 wanneer,เมื่อไหร่,y
@@ -202,8 +204,7 @@ wie,ใคร,y
 wil,อยาก,y
 wit,สีขาว,y
 witwyn,ไวน์ขาว,y
-woensdag,วันพุธ,y
-worrtle,แครรอท,y
 wors,ไส้กรอก,y
+wortel,แครอท,y
 wyn,ไวน์,y
 wêreld,โลก,y

@@ -36,6 +36,7 @@ berada,อยู่ตรง อยู่ที่,y
 berangkat,ออกเดินทาง,y
 berapa,เท่าไหร่ อย่างไร,y
 berasal,มา มาจาก พื้นเพ,y
+berat,หนัก,y
 berbicara,พูด,y
 berdiri,ยืนขึ้น,y
 bergerak,เคลื่อนไหว,y
@@ -45,7 +46,7 @@ berhati-hati,ระมัดระวัง,y
 berhenti,หยุด,y
 beri,ให้,y
 berjalan,เดิน,y
-berkembang,คืบหน้า ก้าวหน้า,y
+berkembang,พัฒนา เติบโต ก้าวหน้า,y
 berkumpul,รวมตัวกัน,y
 berkunjung,เยี่ยมเยียน,y
 berlaku,ใช้งานได้ มีผล,y
@@ -75,13 +76,14 @@ bukit,เนินเขา ภูเขาเตี้ย ๆ,y
 buku,หนังสือ,y
 bungkus,ห่อ แพ็ก กลับบ้าน,y
 buruk,ร้าย ไม่ดี,y
-cantik,สวยงาม,y
+cantik,สวยงาม (คน),y
 cari,หา ค้นหา,y
 celana,กางเกง,y
 cincau,เฉาก๊วย,y
 cinta,รัก (คนรัก),y
 coba,ลอง พยายาม,y
 cokelat,ช็อกโกแลต สีน้ำตาล,y
+cukup,พอ เพียงพอ,y
 daging,เนื้อ,y
 dan,และ,y
 dapat,ได้รับ มีคนให้ (สิ่งของ),y
@@ -167,7 +169,8 @@ kembali,กลับมา,y
 kemeja,เสื้อเชิต,y
 kenapa,ทำไม,y
 kereta,รถไฟ,y
-ketika,ในขณะที่,y
+ketika,ตอนที่ เมื่อ,y
+khusus,พิเศษ เฉพาะ,y
 kiblat,ทิศละหมาด,y
 kita,ฉันและเธอ พวกเรา (รวมผู้ฟัง),y
 kopi,กาแฟ,y
@@ -179,9 +182,10 @@ kucing,แมว,y
 kue,ขนมเค้ก,y
 kuning,สีเหลือง,y
 kurang,ขาด ลบ ลดลง ไม่พอ,y
-lagi,อีกครั้ง,y
+lagi,อีก อีกครั้ง,y
 lagu,เพลง,y
 lain,อื่น แตกต่าง,y
+lebih,มากกว่า ~กว่า,y
 lelaki,ผู้ชาย,y
 lempar,ขว้าง โยน,y
 lihat,ดู มอง,y
@@ -194,7 +198,7 @@ makanan,อาหาร,y
 malam,ตอนกลางคืน,y
 mana,ที่ไหน,y
 manis,หวาน,y
-mantap,ยอดเยี่ยม สุดยอด,y
+mantap,ยอดเยี่ยม สุดยอด / มั่นคง,y
 mantel,เสื้อโค้ต,y
 masuk,เข้าไปข้างใน,y
 mata,ดวงตา,y
@@ -229,8 +233,8 @@ merawat,ดูแลรักษา พยาบาล,y
 mereka,พวกเขา,y
 merica,พริกไทย,y
 merusak,ทำลาย ทำให้พัง,y
-milih,เลือก คัดเลือก,y
-milik,ของ สิ่งของ,y
+milih,เลือก คัดเลือก (กันเอง),y
+milik,เป็นของ ของ(ใคร),y
 minta,ขอ,y
 minum,ดื่ม,y
 minuman,เครื่องดื่ม,y
@@ -240,6 +244,7 @@ muda,อายุน้อย,y
 mudah,ง่าย,y
 mulai,เริ่ม,y
 muncul,โผล่มา ปรากฏ,y
+nakal,ซน ดื้อ,y
 nama,ชื่อ,y
 namun,อย่างไรก็ตาม,y
 nasi,ข้าว,y
@@ -253,7 +258,7 @@ pakai,สวมใส่,y
 pakaian,เสื้อผ้า,y
 panas,ร้อน,y
 panggil,เรียก,y
-pangkalan,ท่าเรือ จุดจอด,y
+pangkalan,ท่าเรือ (มาเลย์) / จุดจอด(วิน รถ),y
 panjang,ยาว นาน,y
 pasar,ตลาด,y
 payung,ร่ม,y
@@ -267,6 +272,7 @@ persen,ร้อยละ เปอร์เซนต์,y
 pertama,ที่หนึ่ง,y
 pertanyaan,คำถาม,y
 pesan,สั่ง (อาหาร),y
+pilih,เลือก คัดเลือก (!m),y
 pintar,ฉลาด เก่ง,y
 pisang,กล้วย,y
 pria,ผู้ชาย (ทางการ),y
@@ -275,13 +281,17 @@ pulau,เกาะ,y
 puluhan,หลายสิบ,y
 punya,มี,y
 putih,สีขาว,y
+ragu,ลังเล ไม่แน่ใจ,y
+ramah,เป็นมิตร,y
 ratusan,หลายร้อย,y
 restoran,ร้านอาหาร,y
 ribuan,หลายพัน,y
+ringan,เบา,y
 rok,กระโปรง,y
 roti,โรตี ขนมปัง,y
 ruang,ห้อง (พื้นที่สำหรับ~),y
 rumah,บ้าน,y
+rumit,ซับซ้อน,y
 rusak,เสีย พัง ชำรุด,y
 sabuk,เข็มขัด,y
 sakit,ป่วย,y
@@ -297,6 +307,7 @@ satu,หนึ่ง,y
 saya,ฉัน (!a),y
 sayang,ชอบ รัก (กันเอง เพื่อน ครอบครัว),y
 sebelas,สิบเอ็ด,y
+sederhana,เรียบง่าย,y
 sedih,เศร้า เสียใจ,y
 sedikit,นิดหน่อย,y
 sejuk,เย็น หนาว (ดี),y
@@ -317,7 +328,7 @@ seribu,หนึ่งพัน,y
 setuju,เห็นด้วย,y
 siang,ตอนกลางวัน,y
 siapa,ใคร,y
-silakan,เชิญ ได้โปรด,y
+silakan,เชิญ,y
 sini,ที่นี่,y
 situ,ตรงนั้น,y
 sore,ตอนบ่าย ตอนเย็น,y
@@ -362,6 +373,7 @@ tulis,เขียน,y
 tunggu,รอ,y
 turut,ตาม เชื่อฟัง,y
 tutup,ปิด,y
+umum,สาธารณะ ทั่วไป,y
 umur,อายุ,y
 ungu,สีม่วง,y
 untuk,เพื่อ สำหรับ,y
