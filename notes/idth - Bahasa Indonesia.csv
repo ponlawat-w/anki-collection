@@ -25,6 +25,7 @@ bank,ธนาคาร,y
 bantu,ช่วยเหลือ,y
 banyak,เยอะ มาก (ปริมาณ),y
 baru,ใหม่,y
+basah,เปียก,y
 bawa,เอามา,y
 bawang putih,กระเทียม,y
 bayar,จ่าย,y
@@ -129,6 +130,7 @@ itik,เป็ด,y
 itu,~นั้น,y
 jadi,ดังนั้น ก็ ก็เลย กลายเป็น,y
 jaga,ดูแล เฝ้า รักษา,y
+jahat,ใจร้าย ชั่วร้าย,y
 jaket,เสื้อแจกเกต,y
 jalan,เดินทาง ถนน,y
 jatuh,ตก หกล้ม,y
@@ -142,7 +144,7 @@ jumpa,พบ เจอ (เป็นทางการ),y
 jus,น้ำผลไม้,y
 kabar,ข่าว ข่าวสาร,y
 kaca,แก้ว กระจก,y
-kaca mata,แว่นตา,y
+kacamata,แว่นตา,y
 kacang,ถั่ว,y
 kaki,เท้า,y
 kali,ครั้ง คูณ,y
@@ -169,6 +171,7 @@ kembali,กลับมา,y
 kemeja,เสื้อเชิต,y
 kenapa,ทำไม,y
 kereta,รถไฟ,y
+kering,แห้ง,y
 ketika,ตอนที่ เมื่อ,y
 khusus,พิเศษ เฉพาะ,y
 kiblat,ทิศละหมาด,y
@@ -190,6 +193,7 @@ lelaki,ผู้ชาย,y
 lempar,ขว้าง โยน,y
 lihat,ดู มอง,y
 lima,ห้า,y
+lucu,ตลก น่ารัก,y
 lupa,ลืม,y
 lusin,โหล,y
 maaf,ขอโทษ,y
@@ -300,7 +304,7 @@ sama,เท่า เหมือน,y
 sambal,ซอสพริก,y
 sampai,จนถึง ถึง (เวลา),y
 sana,ตรงโน้น,y
-sangat,มาก (ขยายคุณศัพท์),y
+sangat,มาก (ขยายคุณศัพท์ / วางข้างหน้า),y
 sarapan,อาหารเช้า,y
 sarung tangan,ถุงมือ,y
 satu,หนึ่ง,y
@@ -312,9 +316,10 @@ sedih,เศร้า เสียใจ,y
 sedikit,นิดหน่อย,y
 sejuk,เย็น หนาว (ดี),y
 sejuta,หนึ่งล้าน,y
+sekali,มาก (ขยายคุณศัพท์ / วางข้างหลัง),y
 sekolah,โรงเรียน,y
 selamat,ขอให้ ปลอดภัย มีความสุข,y
-selapas,หลังจาก,y
+selepas,หลังจาก (มาเลย์),y
 selesai,ทำเสร็จ เสร็จสิ้น,y
 selusin,หนึ่งโหล,y
 sembilan,เก้า,y
@@ -325,6 +330,7 @@ sepuluh,สิบ,y
 seratus,หนึ่งร้อย,y
 seratus dua puluh sembilan,หนึ่งร้อยยี่สิบเก้า,y
 seribu,หนึ่งพัน,y
+serius,จริงจัง,y
 setuju,เห็นด้วย,y
 siang,ตอนกลางวัน,y
 siapa,ใคร,y

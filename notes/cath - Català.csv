@@ -140,8 +140,12 @@ català valencià,tailandés,Add Reverse
 (m.) l'home,ผู้ชาย,y
 (m.) l'hort,สวนผักผลไม้ในบ้าน,y
 (m.) l'hoste,สจ๊วต,y
+(m.) l'idioma,ภาษา (i),y
+(m.) l'indret,สถานที่,
+(m.) l'infermer,บุรุษพยาบาล,y
 (m.) l'ingrés,รายได้,y
 (m.) l'ioga,โยคะ,y
+(m.) l'italià,ภาษาอิตาลี / คนอิตาลี (ช),y
 (m.) l'objecte,วัตถุ,y
 (m.) l'obrer,คนงานผู้ชาย,y
 (m.) l'ocell,นก,y
@@ -161,10 +165,10 @@ català valencià,tailandés,Add Reverse
 (m.) l'èxit,ความสำเร็จ,y
 (m.) l'òrgan,อวัยวะ,y
 Alemanya,ประเทศเยอรมนี,y
+Algèria,ประเทศอัลจีเรีย,y
 Amèrica del Nord,ทวีปอเมริกาเหนือ,y
 Amèrica del Sud,ทวีปอเมริกาใต้,y
 Anglaterra,ประเทศอังกฤษ,y
-Angèria,ประเทศอัลจีเรีย,y
 Bolívia,ประเทศโบลิเวีย,y
 Camboja,กัมพูชา,y
 Canadà,ประเทศแคนาดา,y
@@ -223,7 +227,7 @@ amagar,ซ่อน,y
 amarg,ขม,y
 amoïnar,ทำให้กังวล,y
 ample,หลวม กว้าง,y
-amunt i avall,ในทุก ๆ ทาง,y
+amunt i avall,ไป ๆ มา ๆ ขึ้น ๆ ลง ๆ,y
 anar,ไป,y
 anar a comprar,ซื้อของ,y
 anar-se'n,จาก ออกจาก ไป (es: irse),y
@@ -248,7 +252,7 @@ arruixar,ฉีด สาด โปรย,y
 arrunsar,ย่อลง ทำให้หดลง,y
 assecar,ทำให้แห้ง ตากให้แห้ง,y
 assolellat,ที่โดนแดด,y
-assollir,ทำให้เสร็จ ทำให้บรรลุ,y
+assolir,ทำให้เสร็จ ทำให้บรรลุ,y
 atorgar,อนุมัติ ให้สิทธิ,y
 aturar,จับกุม หยุด,y
 aviat,เร็ว (เช้า),y
@@ -322,7 +326,7 @@ delir,ทำลาย (!t!๓),y
 delir-se per,ต้องการเป็นอย่างมาก อยากอย่างมาก,y
 demanar,ร้องขอ,y
 demà,พรุ่งนี้,y
-descovrir,ค้นพบ หาเจอ (!t),y
+descobrir,ค้นพบ หาเจอ (!t),y
 desenvolupar,พัฒนา,y
 desitjar,ปรารถนา หวัง,y
 despertar-se,ตื่น (!ll),y
@@ -435,12 +439,12 @@ el colp,การต่อย (es: el golpe),y
 el colze,ข้อศอก,y
 el col·legi,โรงเรียน (c),y
 el company,เพื่อนร่วมชั้น เพื่อนร่วมงาน (ชาย),y
+el comptable,นักบัญชีผู้ชาย,y
 el compte,เรื่องเล่า บิล,y
 el concert,คอนเสิร์ต,y
 el conductor,คนขับรถผู้ชาย (!x),y
 el coneixement,ความรู้,y
 el conill,กระต่าย,y
-el contable,นักบัญชีผู้ชาย,y
 el contingut,เนื้อหา,y
 el contracte,สัญญา (ฉบับ),y
 el cor,หัวใจ,y
@@ -493,9 +497,10 @@ el fillastre,ลูกติดผู้ชาย,y
 el fillol,ลูกเลี้ยงผู้ชาย,y
 el flaix,แฟลช,y
 el foc,ไฟ 🔥,y
-el foguer,เตา,y
+el foguer,เตา หัวเตา (๒),y
 el fontaner,ช่างประปา (!ll),y
 el formatge,ชีส,y
+el forn,เตาอบ เตา (๑),y
 el forn de pa,ร้านขนมปัง,y
 el forner,คนทำขนมปังผู้ชาย,y
 el fotimer,ความเยอะแยะมาก (เป็นกันเอง),y
@@ -533,11 +538,7 @@ el got,แก้ว (พาชนะ),y
 el granger,ชาวนา (!c),y
 el grau,ระดับชั้น (!n),y
 el grec,ภาษากรีก / คนกรีก (ช),y
-el idioma,ภาษา (i),y
-el indret,สถานที่,
-el infermer,บุรุษพยาบาล,y
 el iogurt,โยเกิร์ต,y
-el italià,ภาษาอิตาลี / คนอิตาลี (ช),y
 el japonés,ภาษาญี่ปุ่น / คนญี่ปุ่น (ช),y
 el joc,เกม,y
 el judici,การพิพากษา,y
@@ -569,7 +570,7 @@ el mariner,กะลาสีเรือผู้ชาย,y
 el marit,สามี (m),y
 el martell,ค้อน,y
 el març,มีนาคม,y
-el matalàs,เบาะนั่ง เบาะรอง,y
+el matalàs,ที่นอน ฟูก,y
 el matí,ตอนเช้า,y
 el mecànic,ช่างเครื่องยนต์ผู้ชาย,y
 el meló d'Alger,แตงโม,y
@@ -609,11 +610,12 @@ el notari,พนักงานทะเบียนผู้ชาย,y
 el novembre,พฤศจิกายน,y
 el núvol,เมฆ,y
 el pa,ขนมปัง,y
-el padrastro,พ่อเลี้ยง (จากแม่แต่งงานใหม่),y
+el padrastre,พ่อเลี้ยง (จากแม่แต่งงานใหม่),y
 el padrí,พ่อทูลหัว,y
 el palau,วัง,y
 el pallasso,ตัวตลกผู้ชาย,y
 el palmito,พัดแบบวาเลนเซีย,y
+el panxell,น่อง (ล่างขา),y
 el paper,กระดาษ,y
 el paraigua,ร่ม,y
 el paraigüer,ที่วางร่ม,y
@@ -627,7 +629,6 @@ el patiment,ความทรมาน,y
 el patí,ชานบ้าน,y
 el peatge,ด่านเก็บค่าทางด่วน,y
 el pegament,กาว,y
-el pegat,พลาสเตอร์ปิดแผล (เล็ก),y
 el peix,ปลา,y
 el peluquer,ช่างตัดผมผู้ชาย,y
 el percentatge,เปอร์เซ็นต์ ร้อยละ,y
@@ -804,7 +805,7 @@ estimar,ชอบ รัก,y
 estirar,ดึง,y
 estret,แคบ คับ,y
 estripar,แกะออก ผ่าไส้,y
-estufarrar / estarrufar,(ขน)ลุก,y
+estufarrar-se / estarrufar-se,(ขน)ลุก,y
 estúpid,โง่,y
 esvelt,ผอมเพรียว สลิม,y
 etzibar,ต่อย ขว้าง เถียง,
@@ -824,7 +825,7 @@ fin,บาง,y
 fora,ด้านนอก,y
 fosc,มืด,y
 francesa,เกี่ยวกับฝรั่งเศส (ญ),y
-fregar,ถู (พื้น) [คำกริยา],y
+fregar,ถู (พื้น),y
 fregir,ทอด,y
 fumejar,ปล่อยควัน,y
 gairebé,เกือบ (!q),y
@@ -872,7 +873,7 @@ la bombolla,ฟอง แผลพุพอง,y
 la bossa,กระเป๋าถือ,y
 la botifarra,ไส้กรอก(เลือด),y
 la botiga,ร้านค้า,y
-la botzina,เสียงแตร(รถ),y
+la botzina,แตร(รถ),y
 la branca,กิ่งก้านสาขา,y
 la brusa,ชุดสตรี,y
 la bufanda,ผ้าพันคอ,y
@@ -913,9 +914,9 @@ la claveguera,ท่อระบายน้ำ,y
 la comoditat,การอำนวยความสะดวก สิ่งอำนวยความสะดวก,y
 la companya,เพื่อนร่วมชั้น เพื่อนร่วมงาน (หญิง),y
 la competència,การแข่งขัน,y
+la comptable,นักบัญชีผู้หญิง,y
 la conductora,คนขับรถผู้หญิง,y
 la conseqüència,ผลสืบเนื่อง,y
-la contable,นักบัญชีผู้หญิง,y
 la conversa,บทสนทนา,y
 la cortina,ผ้าม่าน,y
 la cosina,ลูกพี่ลูกน้องผู้หญิง,y
@@ -924,7 +925,7 @@ la creïlla,มันฝรั่ง (!p),y
 la cua,หาง แถว,y
 la cuina,ห้องครัว,y
 la cuinera,คนทำอาหารผู้หญิง กุ๊กผู้หญิง,y
-la cuixa,น่อง,y
+la cuixa,น่อง (ต้นขา) / น่อง (ไก่),y
 la cullera,ช้อน,y
 la cullerada,ช้อน (ลักษณนาม),y
 la cunyada,พี่สะใภ้ น้องสะใภ้,y
@@ -1146,6 +1147,7 @@ la terrassa,ระเบียง ชานบ้าน (t),y
 la tesi,วิทยานิพนธ์,y
 la teulada,หลังคา,y
 la tia,ป้า น้าอาผู้หญิง,y
+la tireta,พลาสเตอร์ปิดแผล (เล็ก),y
 la tomaca,มะเขือเทศ,y
 la tona,ตัน,y
 la torrada,ขนมปังปิ้ง,y
@@ -1189,7 +1191,7 @@ llavar,ล้าง,y
 llavors,ตอนนั้น ดังนั้น (es: entonces) (!a),y
 llegir,อ่าน,y
 lleig,น่าเกลียด อัปลักษณ์,y
-llest,ฉลาด,y
+llest,ฉลาด (!i),y
 lleuger,เบา บาง ไม่บาดเจ็บ,y
 llevar-se,ลุก (ตื่น) (ll),y
 llis,(ผม) ตรง,y
@@ -1260,6 +1262,7 @@ pitjar,เหยียบ เน้น ย้ำ,y
 pitjor,แย่กว่า,y
 pla,จริง ๆ แน่ ๆ (คำเน้น),y
 ple,เต็ม,y
+plegar,เลิกงาน / พับ,y
 plorar,ร้องไห้,y
 ploure,(ฝน)ตก,y
 ploure a bots i barrals,ฝนตกหนักมาก (สำนวน),y
@@ -1351,7 +1354,7 @@ treballar,ทำงาน,y
 tremolós,ที่สั่นเครือ,y
 trencar,ทำให้พัง (!d),y
 trencat,พัง ชำรุด,y
-triar,เลือก,y
+triar,เลือก (!e),y
 trigar,ใช้เวลา,y
 trist,เศร้า,y
 trobar,พบ เจอ,y

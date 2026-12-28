@@ -8,6 +8,7 @@ tailandés,català valencià,หมายเหตุ
 (ฉัน)ฉันชอบส้ม(พหู),"A mi, m'agraden les taronges.",ซ้ำฉัน
 เธอทานอาหารเช้าตอนกี่โมง,A quina hora et desdejunes?,
 รถไฟออกกี่โมง,A quina hora ix el tren?,
+เธอเลิกงานกี่โมง,A quina hora plegues?,
 เธอจะตื่นกี่โมง,A quina hora t'aixecaràs?,
 เธอจะไปจากที่นี่กี่โมง,A quina hora te'n vas d'aci?,
 เธอไปโรงเรียน(c)ตอนกี่โมง,A quina hora vas al col·legi?,tu
@@ -23,6 +24,7 @@ tailandés,català valencià,หมายเหตุ
 กรุณายกศอกขึ้น,"Aixeca els colzes, si us plau.",
 สิ่งนั้นทำให้เรากลัวได้ในบางที(t),Això ens fa por de tant en tant.,
 นั่นไม่ใช่ทางเข้า แต่เป็นทางออก,"Això no és l'entrada, sinó l'eixida.",
+อันนี้สิอร่อยจริง,Això pla que és bo.,
 ช่วยฉันยกของทั้งหมดนี่ไปไว้ชั้นบนให้หน่อย,Ajuda'm a pujar tot això cap a dalt.,
 ตรงกลางของบ้านมีห้องครัว,Al centre de la casa hi ha una cuina.,
 ทางเหนือมีคนจากทางใต้ และทางใต้ก็มีคนจากทางเหนือเช่นกัน,"Al nord hi ha gent del sud, i al sud també hi ha gent del nord.",
@@ -123,6 +125,7 @@ tailandés,català valencià,หมายเหตุ
 เขาว่ายน้ำไปไวว่าฉันเดินอีก,Ell nadant va més ràpid que jo caminant.,
 เขาไม่เคยเห็นพ่อแม่เขาโกรธมากขนาดนี้มาก่อน และเขากลัวมาก,"Ell no havia vist mai els seus pares tan enfadats, i tenia molta por.",- pretèrit imperfet
 เขาไม่ปฏิเสธใครเลย,Ell no rebutja ningú.,
+อย่างเขาน่ะเหรอจะมา,Ell pla vindrà.,
 เขาเดินตรงไปเสมอ,Ell sempre va endavant.,
 เขามีศีรษะที่ใหญ่,Ell té un cap gran.,
 เขาตกจากม้า,Ell va caure del cavall.,- pasat
@@ -202,7 +205,7 @@ Tom พูดภาษาอังกฤษและกำลังเรีย�
 เขาได้ทำประตูที่ไวที่สุดในลีก,Ha fet el gol més ràpid de la lliga.,
 ฝนได้ตกหนัก,Ha plogut molt.,
 ฉันต้องเตรียมตัว,Haig de preparar-me.,
-พวกเขาบรรลุเป้าหมายของตัวเองแล้ว,Han assollit els seus objectius.,
+พวกเขาบรรลุเป้าหมายของตัวเองแล้ว,Han assolit els seus objectius.,
 พวกเขาได้เริ่มพูด,Han començat a parlar.,
 เธอต้องมีส่วนร่วมในความขัดแย้งนี้นะ,Has de prendre part en aquest conflicte.,
 คุณเคยทรมานกับอาการปวดหัวที่รุนแรงขนาดนี้มาก่อนหรือไม่,Has patit mai un mal de cap tan fort?,
@@ -277,7 +280,7 @@ Ivan เกิดในฤดูใบไม้ผลิ ช่วงปลา�
 งานใหม่นี้ต้องการสติปัญญามากขึ้น,La nova tasca necessita més intel·ligència.,
 คนไข้(ญ)มีความดันต่ำ,La pacient té la pressió baixa.,
 คน(p)ที่ฉันพูดถึงก็คือเธอ,La persona de qui parle eres tu.,
-ตำรวจไม่เคยรู้เลยว่าเกิดอะไรขึ้น,La policia mai va descovrir el que havia passat.,- passat<br>- ไม่ค้นพบสิ่งที่ได้เกิดขึ้น
+ตำรวจไม่เคยรู้เลยว่าเกิดอะไรขึ้น,La policia mai va descobrir el que havia passat.,- passat<br>- ไม่ค้นพบสิ่งที่ได้เกิดขึ้น
 อาจารย์(ญ!m)อยู่ด้านหลังโต๊ะ ด้านหน้ากระดานดำ,"La professora està darrere de la taula, davant de la pissarra.",
 การสูญเสียเงินนั้นสร้างผลกระทบแก่ครอบครัวของเรา,La pèrdua de diners afecta la nostra família.,
 วิทยุที่ฉันฟังนั้นเปิดเพลงเยอะมาก,La ràdio que escolte jo posa molta música.,
@@ -306,6 +309,7 @@ Ivan เกิดในฤดูใบไม้ผลิ ช่วงปลา�
 ไกลจากที่นี่ ฉันเห็นสัตว์บางตัวกำลังวิ่ง,"Lluny d'aci, veig alguns animals corrent.",
 ฉันชอบกินอาหารเช้าที่ร้านกาแฟ,M'agrada desdejunar-me al café.,
 ฉันชอบปากกาที่ฉันใช้เขียน,M'agrada el bolígraf amb que escric.,
+ฉันชอบไออุ่นของดวงอาทิตย์,M'agrada l'escalfor del sol.,
 ฉันชอบกลิ่น(!f)ของเธอ,M'agrada la teua olor.,
 ฉันชอบที่วิชาเรียนให้ประสบการณ์(แก่เธอ)ด้วยและไม่ใช่แค่เนื้อหา,M'agrada quan un curs et dóna experiències i no només contingut.,
 พวกเขาได้รับฉันเข้าเรียนในมหาวิทยาลัยนี้,M'han admés en aquesta universitat.,
@@ -414,6 +418,8 @@ Ivan เกิดในฤดูใบไม้ผลิ ช่วงปลา�
 พวกเขาต้องจ่ายดอกเบี้ย(ของตัวเอง),S'han de pagar els interessos.,
 เธอรู้ไหมว่าฝนจะตกป่าว,Saps si plourà?,
 เขาเขียนด้วย<b><u>มือซ้าย</u></b>เสมอ,Sempre escriu amb l'esquerra.,<b><i><u>ไม่ใช่ขวา</u></i></b>
+จะดีกว่าถ้าเธอไม่ไป ๆ มา ๆ ทั้งวัน,Seria millor que no anessis amunt i avall tot el dia.,
+จะดีกว่าถ้าเธอไม่ไปที่นั่น,Seria millor que no hi anessis.,
 ถ้าเธอสามารถอธิบายมัน(ช)ได้ มันก็ไม่ใช้ปัญหาแล้ว,"Si el pots explicar, ja no és un problema.",
 ถ้าฉันเรียนได้มากพอ ฉันสามารถจบหลักสูตรกาตาลันได้,"Si estudie prou, puc traure'm el títol de català.",
 ถ้าเธอทำเสียงรบกวน ฉันจะเสียสมาธิ,"Si fas soroll, perd la concentració.",
@@ -436,6 +442,7 @@ Ivan เกิดในฤดูใบไม้ผลิ ช่วงปลา�
 เธอมีพี่น้องไหม / ใช่ ฉันมี,"Tens germans? / Sí, en tinc.",
 "กี่โมงแล้ว ",Tens hora?,ถามด้วย tindre + tu
 มือเธอสปกรก,Tens les mans brutes.,เธอมีมือ(พหู)ที่สกปรก
+ฉันหนาวสั่นเพราะว่าอากาศหนาวมาก,Tinc calfreds perquè fa molt de fred.,
 ฉันมีดวงตาสีน้ำตาล(!m),Tinc els ulls castanys.,
 ฉันอิจฉาชุดเดรสใหม่ของเขา,Tinc enveja del seu vestit nou.,
 ฉันอิ่ม (ท้องฉันอิ่ม),Tinc l'estómac ple.,
@@ -464,7 +471,6 @@ Ivan เกิดในฤดูใบไม้ผลิ ช่วงปลา�
 ฉันจะกินข้าวเที่ยง,Vaig a dinar.,
 ฉันเปิดไฟบนโต๊ะเล็กและฉันก็นั่งไว่ห้างบนเตียง,Vaig encendre el llum de la tauleta i vaig seure al llit amb les cames creuades.,- passat
 ฉันถอยหลังหนึ่งก้าวโดยไม่รู้สึกตัว,Vaig fer un pas enrere instintivament.,
-ฉันอ่านไปราว ๆ พันหน้า,Vaig llegir pla mil pàgines.,- pasat
 ฉันได้ยินเสียงน้องชายร้องไห้,Vaig sentir al germà plorant.,- passat
 พวกเรามาถึงเมื่อวันอังคาร,Vam arribar dimarts.,- pasat
 เราบอกว่าเธอ(๓)ไปป่า,Vam dir que ella va anar al bosc.,- pasat

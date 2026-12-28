@@ -4,7 +4,7 @@ aking,ของฉัน (หน้านาม),y
 aklat,หนังสือ,y
 ako,ฉัน,y
 alin,อันไหน,y
-ama,พ่อ,y
+ama,พ่อ (!t),y
 aming,ของเรา kami (-2) (หน้านาม),y
 anak,ลูก,y
 anim,หก (ตัวเลข),y
@@ -48,6 +48,9 @@ dalawampu&#x27;t lima,ยี่สิบห้า,y
 dalawang daan,สองร้อย,y
 damit,ชุด เสื้อผ้า,y
 dapat,ต้อง,y
+dito,ที่นี่,y
+diyan,ที่นั่น ตรงนั้น,y
+doon,ที่โน่น ตรงโน้น,y
 dumating,มาถึง,y
 estudyante,นักเรียน,y
 gabi,ตอนเย็น กลางคืน,y
@@ -69,7 +72,7 @@ ibon,นก,y
 ikaw,เธอ (S~),y
 ilan,กี่อัน กี่ชิ้น เท่าไหร่,y
 ilog,แม่น้ำ,y
-ina,แม่,y
+ina,แม่ (!n),y
 inyong,ของคุณ พหู/สุภาพ (หน้านาม),y
 isa,หนึ่ง,y
 isang libo,หนึ่งพัน,y
@@ -142,7 +145,7 @@ magpagaling,พักฟื้น รักษาตัว(ให้หาย),y
 magpunta,ไป (!p),y
 magsalita,พูด,y
 magsayaw,เต้น,y
-magsulat,เขียน (ลงไป),y
+magsulat,เขียน (!s),y
 magtanim,ปลูก,y
 magtanong,ถาม (คำถาม),y
 magulang,พ่อแม่,y
@@ -183,6 +186,7 @@ mo,ของเธอ (หลังนาม),y
 mura,ราคาถูก,y
 naman,เช่นกัน (!r),y
 namin,ของเรา kami (-2) (หลังนาม),y
+nanay,แม่ (!i),y
 napaka,~มาก ๆ เหลือเกิน,y
 nasaan,อยู่ที่ไหน (ตำแหน่ง),y
 natin,ของเรา tayo (+2) (หลังนาม),y
@@ -213,7 +217,6 @@ pusa,แมว,y
 puti,สีขาว,y
 radyo,วิทยุ,y
 rin,ก็ เช่นกัน (!n),y
-rito,ที่นี่,y
 saan,ที่ไหน (เหตุการณ์),y
 saging,กล้วย,y
 sampu,สิบ,y
@@ -235,6 +238,7 @@ tahimik,เงียบ,y
 tamad,ขี้เกียจ,y
 tanghali,ตอนกลางวัน,y
 tao,คน,y
+tatay,พ่อ (!a),y
 tatlo,สาม,y
 tatlong daan,สามร้อย,y
 tatlumpu,สามสิบ,y

@@ -10,9 +10,9 @@ français,thaïlandais,Add Reverse
 (f.) l'avocate,ทนายความ (ญ),y
 (f.) l'eau,น้ำ,y
 (f.) l'entreprise,บริษัท ธุรกิจ,y
-(f.) l'espèce,ชนิด ประเภท,y
+(f.) l'espèce,ชนิด สายพันธุ์ (สิ่งมีชีวิต),y
 (f.) l'heure,ชั่วโมง,y
-(f.) l'huile,น้ำมัน,y
+(f.) l'huile,น้ำมัน (ทำอาหาร),y
 (f.) l'idée,ความคิด ไอเดีย,y
 (f.) l'orange,ส้ม (ผลไม้),y
 (f.) l'école,โรงเรียน,y
@@ -211,7 +211,7 @@ la chaussette,ถุงเท้า,y
 la chaussure,รองเท้า,y
 la chemise,เสื้อเชิต,y
 la chienne,สุนัขตัวเมีย,y
-la chose,สิ่งของ,y
+la chose,สิ่งของ (!o),y
 la clé,กุญแจ,y
 la confiture,แยม,y
 la copine,แฟน (ญ),y
@@ -237,7 +237,7 @@ la jupe,กระโปรง,y
 la langue,ภาษา,y
 la lettre,จดหมาย,y
 la leçon,บทเรียน,y
-la limonade,น้ำมะนาว,y
+la limonade,น้ำมะนาวโซดา,y
 la main,มือ,y
 la maison,บ้าน,y
 la maman,แม่ มาม๊า,y
@@ -300,7 +300,7 @@ le bureau,โต๊ะทำงาน ห้องทำงาน,y
 le bus,รถเมล์,y
 le bœuf,เนื้อวัว,y
 le cadeau,ของขวัญ,y
-le cahier,สมุดจด,y
+le cahier,สมุด,y
 le canapé,โซฟา,y
 le canard,เป็ด,y
 le chapeau,หมวก,y
@@ -351,13 +351,14 @@ le loup,หมาป่า,y
 le légume,ผัก,y
 le macaron,มาการอง,y
 le magasin,ร้านค้า,y
+le mannequin,นายแบบ นางแบบ หุ่นร้านเสื้อผ้า,y
 le manteau,เสื้อโค้ต,y
 le marché,ตลาด,y
 le mari,สามี,y
 le match,แมตช์ การแข่งขัน,y
 le matin,ตอนเช้า,y
 le menu,เมนู,y
-le modèle,นายแบบ โมเดล,y
+le modèle,แบบ รุ่น โมเดล,y
 le mot,คำ คำพูด คำศัพท์,y
 le mécanicien,ช่างเครื่อง ช่างซ่อมรถ,y
 le métier,อาชีพ,y
@@ -563,4 +564,5 @@ vrai,ที่เป็นความจริง,y
 écrire,เขียน,y
 énorme,ยิ่งใหญ่ ใหญ่โต (es: enorme),y
 étrange,แปลก ๆ หายาก,y
+étudier,ศึกษา,y
 être,เป็น อยู่ คือ,y

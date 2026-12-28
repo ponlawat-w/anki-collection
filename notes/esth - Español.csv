@@ -63,7 +63,7 @@ acudir,มา เข้าร่วม ไปยัง,
 acusar,ฟ้อง กล่าวหา (!d),y
 adelantar,(ขับรถ)แซง,y
 adelantar por la izquierda,แซงซ้าย,y
-adelgazar,ทำให้ผอม,y
+adelgazar,ผอมลง,y
 adhesivo,ที่ติดแน่น ที่เหนียวติด,y
 aditivo,ที่เพิ่มเข้ามา,y
 adobar,หมักซอส,y
@@ -76,6 +76,7 @@ adyacente,ที่อยู่ติดกัน,y
 afable,สุภาพ เรียบร้อย,y
 afeitarse,โกนหนวด,y
 aferrarse,ยึดมั่นถือมั่น จับแน่น,y
+afilado,คม แหลม (มีด ดินสอ),y
 afrontar,เผชิญหน้า,y
 agacharse,ก้มลง,y
 agarrar,ดึง จับ (a),y
@@ -89,7 +90,7 @@ aguantarse,ทน,
 agudizar la crisis,ทำวิกฤตให้วิกฤตยิ่งขึ้น,y
 agudo,คม ที่มีเสียงสูง,y
 ahogarse,สำลัก,y
-ahorcar,แขวน ห้อย โหน,y
+ahorcar,แขวนคอ,y
 aislante,ที่เป็นฉนวน,y
 ajardinar,ทำให้เป็นพื้นที่สีเขียว ทำให้เป็นสวน,y
 ajeno,ที่เกี่ยวกับของคนอื่น ที่ไม่เกี่ยวข้อง,y
@@ -306,8 +307,8 @@ dar la lata,รบกวน ทำให้รำคาญ,
 dar mal de puerco,หนังท้องตึงหนังตาหย่อน (เม็กซิโก),y
 dar pistas,ให้เบาะแส,y
 dar un frenazo / pegar un frenazo,เบรกอย่างแรง,y
+darse con un canto en los dientes,(สำนวน) แค่นี้ก็ดีแค่ไหน พอใจแล้วที่ไม่แย่เท่าที่คิด,y
 darse por vencido,ยอม,
-darse un canto en los dientes,(สำนวน) การแก้บนหลังจากเกิดสิ่งที่ดีหรือไม่แย่เท่าที่คิด,y
 de ahí,ดังนั้น,
 de antemano,ล่วงหน้า,y
 de puntillas,(เดิน)เขย่งปลายเท้า,y
@@ -378,11 +379,12 @@ discordante,ซึ่งไม่สอดคล้องกัน,
 disimular,เก็บ ซ่อน (อารมณ์ ความลับ) (d),y
 dispuesto,พร้อม ชำนาญ,
 disuadir,เตือน ห้ามปราม,y
-doblegar,ปราบปราม,y
+doblar,พับ (!p),y
+doblegar,ทำให้ยอมจำนน (!s),y
 domiciliar,ตั้งค่าการชำระเงิน,y
 "donde fueres, haz lo que vieres",เข้าเมืองตาหลิ่วต้องหลิ่วตาตาม,y
 dormilón,ขี้เซา นอนหลับเยอะ,y
-dormir a pierna suelta,นอนพอ,y
+dormir a pierna suelta,นอนหลับสนิท (สำนวน),y
 dormir boca abajo,นอนคว่ำ,y
 dormir boca arriba,นอนหงาย,y
 dormir de lado,นอนตะแคง,y
@@ -635,7 +637,7 @@ el carril,เลน ช่องทางเดินรถ,y
 el carrillón,ไซโลโฟน,y
 el carrito,รถเข็น,y
 el carterista,นักล้วงกระเป๋า,y
-el cartucho,ปลอกกระสุนปืน,y
+el cartucho,กระสุนปืน (ทั้งนัด) ตลับหมึก,y
 el cartílago,กระดูกอ่อน,y
 el cartón,กระดาษลัง,y
 el carámbano,แท่งน้ำแข็ง,y
@@ -758,7 +760,7 @@ el desasosiego,ความรู้สึกไม่สบายใจ,
 el desatascador,ที่ดูดส้วม (แก้ส้วมตัน),y
 el descansillo,ชานพักบันได (!r),y
 el desenlace,จุดจบ ผลลัพธ์ การจบลง,y
-el desequilibrio comercio,ขาดดุลทางการค้า,y
+el desequilibrio comercial,ขาดดุลทางการค้า,y
 el desgarro,กล้ามเนื้อฉีก,y
 el desierto del Sáhara,ทะเลทรายซาฮารา,y
 el desnivel,ทางชัน (d),y
@@ -787,7 +789,7 @@ el dolor articular,อาการปวดข้อ,y
 el dominio,การควบคุม (d),y
 el dorso (de la mano),หลังมือ,y
 el duelo,การไว้อาลัย (!l),y
-el déficit,การขาดทุน,y
+el déficit,การขาดดุล,y
 el eje,แกน เพลา,y
 el ejecutivo,ผู้บริหาร,y
 el embalse,เขื่อน,y
@@ -990,7 +992,7 @@ el lazarillo,คนนำทางคนตาบอด,y
 el lazo,ปม ริบบิน,y
 el lecho,เตียงนอน (l),y
 el lector,เครื่องอ่าน ตัวอ่าน,y
-el legionario,นักรบ กองทหาร,
+el legionario,ทหารในกองทหารโรมัน,
 el león marino,สิงโตทะเล,y
 el ligamento,เอ็น,y
 el limbo,นรก สถานที่ที่ถูกลืม,
@@ -1106,7 +1108,7 @@ el núcleo,นิวเคลียส,y
 el número impar,เลขคี่,y
 el número par,เลขคู่,y
 el número áureo,อัตราส่วนทองคำ,y
-el obispo,บาทหลวง สังฆนายก,y
+el obispo,บิชอป มุขนายก,y
 el ocaso,ยามสนธยา,y
 el ocio,สิ่งที่เป็นอดิเรก เวลาว่าง ความบันเทิง การผ่อนคลาย,y
 el oculista,จักษุแพทย์,y
@@ -1217,7 +1219,7 @@ el porcentaje,ร้อยละ เปอร์เซนต์,y
 el porrón,ขวดไวน์แบบมีจงอยสำหรับยกดื่ม,y
 el portamaletas,รถเข็นกระเป๋าเดินทาง (ในสนามบิน),y
 el portaminas,ดินสอกด,y
-el portarrollo,แกนจ่ายทิชชู่,y
+el portarrollos,แกนจ่ายทิชชู่,y
 el portazo,เสียงกระแทก (เช่น เสียงปิดประตู),y
 el portero,โกล(ตำแหน่ง) พนักงานเปิดประตู,y
 el portero automático,แผงออด (ของอพาร์ตเมนต์),y
@@ -1335,7 +1337,7 @@ el sello,แสตมป์,y
 el semáforo de peatones,สัญญาณไฟคนข้าม,y
 el senado,วุฒิสภา,y
 el senderismo,ไฮกิง,y
-el sendero,ทาง เส้นทาง (s),y
+el sendero,ทางเดินในป่า (!~a),y
 el seno,ค่าไซน์ เต้านม ส่วนเว้า,y
 el serrucho,เลื่อย (คำนาม),y
 el serrín,ขี้เลื่อย,y
@@ -1487,7 +1489,7 @@ emprender,เริ่ม (ธุรกิจ),y
 en cuanto,ทันทีที่,y
 en cuclillas,นั่งยอง,y
 en plan,ราวกับ เหมือน ในฐานะ (!c),y
-en vilo,หยุด เฝ้าคอยอย่างใจจดใจจอ ในสภาวะลุ้น การชะงัก,
+en vilo,เฝ้าคอยอย่างใจจดใจจ่อ ในสภาวะลุ้น / ลอยอยู่ ไม่มีที่รองรับ,
 encajar,เข้าได้พอดี เสียบลงพอดี,y
 encandilar,ทำให้ตามัว ทำให้ทึ่ง (!d),y
 encargarse,รับผิดชอบ ทำหน้าที่ (en: handle),y
@@ -1543,7 +1545,6 @@ estafar,หลอกลวง ฉ้อกล,y
 estamparse,ชน,
 estancar,ทำให้ยืดยาว คงสภาพไว้ ป้องกันไว้,y
 estar a dos velas,(สำนวน) ขาดแคลน มีไม่เพียงพอ ไม่มีเงิน,y
-estar a la luna de Valencia,(สำนวน) เหม่อลอย ไม่มีสติ,y
 estar a tiempo,ยังมีเวลาเหลือ,y
 estar como pez en el agua,สบายมาก รู้สึกดี ปลอดภัย สบาย อยู่ในสภาพแวดล้อมที่ผ่อนคลาย (สำนวน !salsa),y
 estar como un flan,กังวล (สำนวน estar como ~),y
@@ -1552,6 +1553,7 @@ estar como una gamba,โดนแดดเผา ดำแดด (สำนว�
 estar cuatro gatos,(สำนวน) มีคนน้อย,y
 estar de uñas,ทำท่าไม่เป็นมิตร,y
 estar en celo,ติดสัด,y
+estar en la luna de Valencia,(สำนวน) เหม่อลอย ไม่มีสติ,y
 estar en su salsa,อยู่ในที่ที่คุ้นเคย อยู่ในสภาพแวดล้อมที่เหมาะสม (สำนวน estar en ~),y
 estar flipando,ตกใจสุดขีด,
 estar forrado,รวยมาก (สำนวน),y
@@ -1795,7 +1797,7 @@ la calima,พายุทราย เมฆหมอก ฝุ่นควั�
 la calle de sentido único,ถนนเดินรถทางเดียว,y
 la calle sin salida,ทางตัน,y
 la callejuela,ถนนแคบ ๆ,y
-la campana extractora,เครื่องดูดอากาศ,y
+la campana extractora,เครื่องดูดควัน,y
 la campanilla,ลิ้นไก่ (!u),y
 la cana,ผมหงอก (คำนาม),y
 la canasta,ตะกร้า ห่วงบาสเกตบอล,y
@@ -1886,7 +1888,7 @@ la corriente,กระแส(น้ำ),y
 la corteza,พื้นผิว เปลือกหุ้ม เปลือกโลก,y
 la cortina,ผ้าม่าน,y
 la costilla,ซี่โครง,y
-la costra,ขอบ ชั้น (เช่น ผิวชีส),y
+la costra,สะเก็ดแผล ชั้นแข็งที่ผิว,y
 la crema de avellanas y chocolate,ครีมถั่วเฮเซลนัทช็อกโกแลต (นูเทลลา),y
 la cremallera,ซิป,y
 la cresta (de gallo),หงอนไก่,y
@@ -1897,6 +1899,7 @@ la cucharada,ช้อน (ลักษณนาม),y
 la cuenca,ลุ่มน้ำ,y
 la cuerda,เชือก,y
 la cuesta,เนิน,y
+la cuesta empinada,ทางชัน (c),y
 la cuestión,ประเด็น,y
 la cumbre,จุดสูงสุด ยอดเขา (!cm),y
 la cuna,เปล,y
@@ -1931,7 +1934,6 @@ la diáspora,การอพยพถิ่นฐานของชาวยิ�
 la emblema,ตรายี่ห้อรถ,y
 la emboscada,การซุ่มโจมตี,y
 la emisora,สถานีวิทยุโทรทัศน์กระจายเสียง,y
-la empinada,ทางชัน (e),y
 la encadenación,ความเชื่อมต่อกัน,
 la encimera de gas,เตาแก๊ส,y
 la encimera eléctrica,เตาไฟฟ้า,y
@@ -2128,7 +2130,7 @@ la medalla de oro,เหรียญทอง,y
 la medalla de plata,เหรียญเงิน,y
 la mediana,ส่วนที่อยู่ระหว่างเลนถนน เกาะกลาง,y
 la medida,วิธีการ,
-la medusa,แมงกระพรุน,y
+la medusa,แมงกะพรุน,y
 la mejilla,แก้ม,y
 la mena,แร่,y
 la merluza,ปลาเฮก,y
@@ -2157,7 +2159,7 @@ la mostaza,มัสตาร์ด,y
 la mozzarella,ชีสมอสซาเรลลา,y
 la mudanza,การย้ายบ้าน,y
 la muela,ฟันกราม,y
-la muela de juicio,ฟันคุด,y
+la muela del juicio,ฟันคุด,y
 la mugre,ขี้ดิน,y
 la mula,ล่อ (สัตว์),y
 la multa,ค่าปรับ,y
@@ -2165,7 +2167,7 @@ la munición,อาวุธยุทธภัณฑ์,y
 la muralla,กำแพงเมือง,y
 la muñeca (del cuerpo),ข้อมือ,y
 la nalga,แก้มก้น,y
-la nana,เพลงกล่อมเด็ก,y
+la nana,เพลงกล่อมเด็ก (!c),y
 la nata montada,วิปครีม,y
 la navaja,มีดพับ,y
 la nave,ยาน เรือ,y
@@ -2327,7 +2329,7 @@ la sede,สำนักงานใหญ่ สถานที่จัดง�
 la sedición,การก่อจลาจล,y
 la selva,ป่าดงดิบ,y
 la selva tropical,ป่าฝน ป่าดิบชื้น,y
-la senda,ทางเดินแคบ (เช่น ในเดินเขา),y
+la senda,ทางเดินแคบ (เช่น ในการเดินเขา),y
 la sepia,ปลาหมึก (s),y
 la septentrión,ทิศเหนือ (!n),y
 la sepultura,การฝังศพ หลุมศพ (s),e
@@ -2355,15 +2357,13 @@ la sábana,ผ้าปูเตียง,y
 la taquilla,ล็อกเกอร์,y
 la tarima,เวทีในห้องเรียน (พื้นยกระดับสำหรับอาจารย์),y
 la tarjeta de embarque,บอร์ดดิงพาส,y
-la tartana,รถเข็น (เกวียนม้า),y
+la tartana,เกวียนไว้พ่วงม้า,y
 la taza,แก้วกาแฟ,y
 la tela,ผ้า (!r),y
 la tela marinera,ผ้ากะลาสี เรื่องยิ่งใหญ่ ยาก สำคัญ,y
 la tempestad,พายุ (ญ !~a),y
 la termita,ปลวก,y
 la tienda de campaña,เตนท์,y
-la tijera,กรรไกร,y
-la tijera,กรรไกร,y
 la tijereta,แมลงหางหนีบ,y
 la timidez,ความขี้อาย,y
 la tirita,พลาสเตอร์ ผ้าปิดแผล,y
@@ -2436,6 +2436,7 @@ las hemorroides,ริดสีดวงทวาร,y
 las horas punta,ชั่วโมงเร่งด่วน,y
 las náuseas,อาการคลื่นไส้,y
 las palomitas,ป๊อปคอร์น,y
+las tijeras,กรรไกร,y
 las tijeras para uñas,กรรไกรตัดเล็บ,y
 lesionarse,บาดเจ็บ,y
 letal,ถึงตาย,
@@ -2536,7 +2537,7 @@ obviar,หลีกเลี่ยง (o),y
 "ojos que no ven, corazón que no siente",เมื่อไม่รู้ไม่เห็นย่อมไม่รู้สึก,y
 okupar,ครอบครอง/เข้าไปอยู่โดยไม่ได้รับอนุญาต,y
 opuesto,ที่อยู่ตรงข้าม,y
-ordeñar,รีด(นม) คั้นน้ำ,y
+ordeñar,รีด(นม),y
 orinar,ปัสสาวะ (ทางการ),y
 oscurecer,ทำให้มืด,y
 otorgar,มอบรางวัล ให้รางวัล,y
@@ -2585,6 +2586,7 @@ pisotear,กระทืบ,y
 pitar,เป่านกหวีด,y
 planchar,รีดผ้า,y
 plateado,สีเงิน,y
+plegar,พับ (!d),y
 podar,เล็ม (พุ่มไม้),y
 policromado,ซึ่งมีหลายสี,y
 polémico,เป็นที่ขัดแย้ง เป็นที่โต้แย้ง,y
@@ -2736,6 +2738,7 @@ serruchar,เลื่อย (กริยา),y
 si bien,แม้ว่า ในขณะที่,
 siempre que,ตราบใดที่ ก็ต่อเมื่อ,y
 sigiloso,(adj.) ที่แอบ ๆ ลับ ๆ,y
+sin falta,แบบห้ามพลาด ให้ได้แน่ ๆ,
 sinuoso,ที่คดเคี้ยว ที่เลี้ยว ที่เว้า,y
 sirio,คุณศัพท์ของซีเรีย,y
 sobrecoger,ทำให้สะดุ้ง ทำให้กลัว,
@@ -2778,7 +2781,7 @@ tararear,ฮัมเพลง (ร้องเพลงเป็นทำนอ
 tartamudear,พูดติดอ่าง,y
 teclear,พิมพ์ พิมพ์ดีด,y
 tejer,ถัก ทอ,y
-telefonear,โทรหา,y
+telefonear,โทรหา (!ll),y
 tembloroso,ที่สั่น ที่เขย่า,y
 tenaz,เหนียว หนืด ยืนหยัด ยึดแน่น,y
 tender,ตากผ้า,y

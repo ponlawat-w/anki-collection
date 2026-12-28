@@ -31,7 +31,7 @@ das Beispiel,Beispiel,die Beispiele,ตัวอย่าง,y
 das Benzin,Benzin,,น้ำมัน (เบนซิน),y
 das Besteck,Besteck,,เครื่องครัว อุปกรณ์รับประทานอาหาร,y
 das Bett,Bett,die Betten,เตียง,y
-das Bettlaken,Bettlaken,die Bettlaken,ผ้าปูที่นอน (!~b!~t),y
+das Bettlaken,Bettlaken,die Bettlaken,ผ้าปูที่นอน (!~t),y
 das Betttuch,,,ผ้าปูที่นอน (~t),y
 das Bier,Bier,die Biere,เบียร์,y
 das Bild,Bild,die Bilder,รูปวาด รูปภาพ,y
@@ -153,6 +153,7 @@ das Lachssteak,Lachssteak,die Lachssteaks,สเต็กปลาแซลม�
 das Ladegerät,,,สายชาร์จ ที่ชาร์จแบตเตอรี,y
 das Land,Land,die Länder,ประเทศ,y
 das Leben,Leben,die Leben,ชีวิต,y
+das Leder,Leder,,หนังสัตว์,y
 das Lenkrad,Lenkrad,die Lenkräder,พวงมาลัย,y
 das Lesen,Lesen,die Lesen,การอ่านหนังสือ,y
 das Licht,Licht,die Lichter,ไฟ แสง (!F),y
@@ -160,7 +161,7 @@ das Lieblingsessen,Lieblingsessen,die Lieblingsessen,อาหารโปรด
 das Lieblingsgetränk,Lieblingsgetränk,die Lieblingsgetränke,เครื่องดื่มโปรด,y
 das Lied,Lied,die Lieder,เพลง,y
 das Magengeschwür,,,โรคกระเพาะ,y
-das Mal,Mal,die Mäle,ครั้ง,y
+das Mal,Mal,die Male,ครั้ง,y
 das Maß,Maß,die Maße,มาตรวัด การวัด,y
 das Medikament,Medikament,die Medikamente,ยา การรักษา,y
 das Meer,Meer,die Meere,ทะเล,y
@@ -198,7 +199,7 @@ das Publikum,Publikum,die Publiken,ผู้คน ฝูงชน,y
 das Puzzle,Puzzle,die Puzzles,จิกซอว์,y
 das Quartal,Quartal,die Quartale,ไตรมาส,y
 das Radio,Radio,die Radios,วิทยุ,y
-das Rathaus,Rathaus,die Rathäuser,ศาลากลางจังหวัด (~บ้าน),y
+das Rathaus,Rathaus,die Rathäuser,ที่ว่าการเมือง (~บ้าน),y
 das Rauchverbot,Rauchverbot,die Rauchverbote,การห้ามสูบบุหรี่,y
 das Regal,Regal,die Regale,ชั้นวาง,y
 das Restaurant,Restaurant,die Restaurants,ร้านอาหาร,y
@@ -208,7 +209,7 @@ das Rind,Rind,die Rinder,วัว เนื้อวัว,y
 das Rindersteak,Rindersteak,die Rindersteaks,สเต็กเนื้อวัว,y
 das Salz,Salz,die Salze,เกลือ,y
 das Schach,Schach,,หมากรุก,y
-das Schiff,,die Schiffen,เรือ (!B),y
+das Schiff,,die Schiffe,เรือ (!B),y
 das Schild,Schild,die Schilder,ป้าย,y
 das Schlafzimmer,,,ห้องนอน,y
 das Schlagzeug,,,กลองชุด,y
@@ -232,6 +233,7 @@ das Steak,Steak,die Steaks,สเต็ก,y
 das Streichholz,Streichholz,die Streichhölzer,ไม้ขีดไฟ,y
 das Studio,Studio,die Studios,ห้องสตูดิโอ,y
 das Stück,Stück,die Stücke,ชิ้น,y
+das T-Shirt,T-Shirt,die T-Shirts,เสื้อยืด,y
 das Tagebuch,,,ไดอารี,y
 das Taschentuch,,,ผ้าเช็ดหน้า,y
 das Team,Team,die Teams,ทีม (!M),y
@@ -255,7 +257,7 @@ das Visum,Visum,die Visa,วีซ่า,y
 das Wachtelei,,,ไข่นกกระทา,y
 das Waschbecken,Waschbecken,,อ่างล้างมือ,y
 das Waschmittel,Waschmittel,die Waschmittel,ผงซักฟอก,y
-das Waschzeug,Waschzeug,,ผ้าซัก,y
+das Waschzeug,Waschzeug,,ของใช้อาบน้ำล้างหน้า,y
 das Weiblein,Weiblein,,เพศหญิง,y
 das Werk,Werk,die Werke,ผลงาน ชิ้นงาน โรงงาน,y
 das Werkzeug,,die Werkzeuge,เครื่องมือทำงาน อุปกรณ์ช่าง,y
@@ -300,8 +302,8 @@ der Ball,Ball,die Bälle,ลูกบอล,y
 der Ballon,Ballon,die Ballons,ลูกโป่ง บอลลูน,y
 der Bau,Bau,die Bauten,การก่อสร้าง อาคารบ้านเรือน,y
 der Bauch,Bauch,die Bäuche,ท้อง (อวัยวะ),y
-der Bauer,Bauer,die Bauer,ชาวนา,y
-der Bauernhof,Bauernhof,die Bauernhöfe,ฟาร์ม ชานเมือง ต่างจังหวัด บ้านนอก,y
+der Bauer,Bauer,die Bauern,ชาวนา,y
+der Bauernhof,Bauernhof,die Bauernhöfe,ฟาร์ม,y
 der Baum,Baum,die Bäume,ต้นไม้,y
 der Bereich,Bereich,die Bereiche,บริเวณ,y
 der Berg,Berg,die Berge,ดอย ภูเขา,y
@@ -312,7 +314,7 @@ der Besen,Besen,die Besen,ไม้กวาด,y
 der Besitzer,Besitzer,die Besitzer,เจ้าของ,y
 der Besuch,Besuch,die Besuche,การเยี่ยม,y
 der Betreiber,,,ผู้ดำเนินกิจการ ผู้ให้บริการ,y
-der Bettbezug,Bettbezug,die Bettbezüge,ผ้าปูเตียง (!~l),y
+der Bettbezug,Bettbezug,die Bettbezüge,ปลอกผ้านวม,y
 der Bewohner,Bewohner,,ผู้อยู่อาศัย,y
 der Bezirk,Bezirk,die Bezirke,ย่าน เขต ตำบล (กลาง),y
 der Bezug,Bezug,die Bezüge,ปลอก ผ้าหุ้ม,y
@@ -467,7 +469,6 @@ der Landkreis,Landkreis,die Landkreise,เขต อำเภอ (ใหญ่ �
 der Laptop,Laptop,die Laptops,คอมพิวเตอร์โนตบุก,y
 der Lastwagen,Lastwagen,die Lastwagen,รถบรรทุก,y
 der Lautsprecher,Lautsprecher,die Lautsprecher,ลำโพง,y
-der Leder,Leder,,หนังสัตว์,y
 der Leiter,Leiter (Person),die Leiter,ผู้จัดการ หัวหน้า,y
 der Lichtschalter,,die Lichtschalter,สวิตช์ไฟ,y
 der Liebling,Liebling,die Lieblinge,ของโปรด ของชอบ,y
@@ -495,7 +496,6 @@ der Monat,Monat,die Monate,เดือน,y
 der Mond,Mond,die Monde,ดวงจันทร์,y
 der Montag,,,วันจันทร์,y
 der Morgen,Morgen,die Morgen,ตอนเช้า,y
-der Moschee,Moschee,die Moscheen,มัสยิด,y
 der Motor,Motor,die Motoren,เครื่องยนต์,y
 der Mund,Mund,die Münder,ปาก,y
 der Mut,Mut,,ความกล้าหาญ ความพยายาม,y
@@ -565,7 +565,7 @@ der Saft,Saft,die Säfte,น้ำผลไม้,y
 der Salat,Salat,die Salate,สลัด,y
 der Samstag,,,วันเสาร์,y
 der Satz,Satz,die Sätze,ประโยค,y
-der Schal,Schal,die Schale,ผ้าพันคอ (!t),y
+der Schal,Schal,die Schale / die Schals,ผ้าพันคอ (!t),y
 der Schatz,Schatz,die Schätze,สมบัติ ที่รัก,y
 der Schein,Schein,die Scheine,เอกสาร ใบรับรอง ธนบัตร,y
 der Schirm,Schirm,die Schirme,ร่ม (!ฝน),y
@@ -858,7 +858,7 @@ die Kartoffel,Kartoffel,die Kartoffeln,มันฝรั่ง,y
 die Kasse,Kasse,die Kassen,เคาเตอร์แคชเชียร์,y
 die Katze,Katze,die Katzen,แมว,y
 die Kenntnis,Kenntnis,die Kenntnisse,ความรู้,y
-die Kerze,Kerze," die Kerzen",เทียนไข,y
+die Kerze,Kerze,die Kerzen,เทียนไข,y
 die Kette,Kette,die Ketten,สร้อยคอ โซ่,y
 die Kettensäge,,,เลื่อยไฟฟ้า,y
 die Kirche,Kirche,die Kirchen,โบสถ์,y
@@ -929,6 +929,7 @@ die Mittagspause,Mittagspause,die Mittagspausen,พักกลางวัน,y
 die Mitte,Mitte,die Mitten,ตรงกลาง,y
 die Mitteilung,,,ข้อความ,y
 die Mitternacht,Mitternacht,die Mitternächte,ช่วงเที่ยงคืน,y
+die Moschee,Moschee,die Moscheen,มัสยิด,y
 die Musik,Musik,die Musik,ดนตรี,y
 die Mutter,Mutter,die Mütter,แม่,y
 die Möglichkeit,Möglichkeit,die Möglichkeiten,ทางเลือก โอกาส ความเป็นไปได้,y
@@ -1095,7 +1096,7 @@ die Wohnung,Wohnung,die Wohnungen,บ้าน อพาร์ตเมนต์
 die Wolke,Wolke,die Wolken,ก้อนเมฆ,y
 die Wurst,Wurst,die Würste,ไส้กรอก,y
 die Wärme,Wärme,,ความอบอุ่น,y
-die Wäsche,Wäsche,die Wäschen,การล้าง การซักผ้า,y
+die Wäsche,Wäsche,die Wäschen,ผ้าซัก การซักผ้า,y
 die Zahl,Zahl,die Zahlen,ตัวเลข จำนวน,y
 die Zahnbürste,Zahnbürste,die Zahnbürsten,แปรงสีฟัน,y
 die Zahnpasta,Zahnpasta,die Zahnpastas,ยาสีฟัน,y

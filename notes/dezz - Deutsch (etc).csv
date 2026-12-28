@@ -39,13 +39,14 @@ anstarren,V.,จ้องมอง (~s~),y
 anziehen,V.,สวมใส่ (!~h),y
 arm,Adj.,จน,y
 auf,präp.,อยู่บน (สัมผัส),y
+auf jeden Fall,Adv.,ชัวร์ ไม่พลาด,y
 auf sein,V.,เปิดอยู่ (ไม่ใช้ไฟฟ้า),y
 aufgeben,V.,ยอมแพ้,y
 aufhören,V.,หยุด (a),y
 aufmachen,[Trennbare] V.,เปิด (ไม่ใช่ไฟฟ้า),y
 aufpassen,V.,ระวัง ดูดี ๆ ตั้งใจดู,y
 aufregend,Adj.,น่าตื่นเต้น (!s),y
-aufräumen,V.,จัด ทำความสะอาด,y
+aufräumen,V.,เก็บกวาด จัดให้เป็นระเบียบ,y
 aufschreiben,V.,จด,y
 aufstehen,V.,ตื่นนอน (ลุกจากที่นอน),y
 aufwachen,V.,ตื่น (รู้สึกตัว) (a),y
@@ -86,10 +87,11 @@ bereits,Adv.,แล้ว เพิ่งจะ,y
 beruflich,Adj.,อาชีพ (คำคุณศัพท์),y
 beschreiben,V.,บรรยาย อธิบายลักษณะ (en: describe),y
 besetzt,Adj.,ไม่ว่าง ยุ่ง,y
-besichtigen,V.,ท่องเที่ยว เยี่ยมชม ดู,y
+besichtigen,V.,เยี่ยมชม(สถานที่) เที่ยวชม,y
 besonder,Adj.,ที่เป็นพิเศษ โดยเฉพาะ (!e),y
 besorgt,Adj.,เป็นกังวล,y
 bestellen,V.,สั่ง,y
+bestimmt,Adv.,คง~แน่ ๆ,y
 bestätigen,V.,ยืนยัน รับรู้,y
 besuchen,V.,(กริยา)เยี่ยม,y
 betrachten,V.,มองดูอย่างพินิจพิจารณา,y
@@ -144,7 +146,7 @@ durch,Präp.,ผ่านทาง,y
 durchaus,Adv.,"เลยทีเดียว อย่างแน่นอน (en: quite, absolutely)",y
 durchqueren,V.,เดินตัด,y
 duschen,V.,อาบน้ำ (ฝักบัว),y
-dürfen,V.,อนุญาต (!e),y
+dürfen,V.,ได้รับอนุญาต,y
 echt,Adj.,ที่มีอยู่จริง ที่เป็นของแท้,y
 egal,Adj.,ไม่สำคัญ เท่า ๆ กัน พอ ๆ กัน,y
 ehemalig,Adj.,เก่า (ex),y
@@ -176,9 +178,9 @@ entschuldigen,V.,ยกโทษ ให้อภัย,y
 entweder ~ oder,Konk.,ไม่ ~ ก็ (en: either ~ or),y
 ergänzen,V.,เติม ทำให้สมบูรณ์,y
 erinnern,V.,ทำให้ระลึกได้,y
-erkennen,V.,จำได้ ระลึกได้,y
+erkennen,V.,จำ(หน้า)ได้ ดูออก,y
 erklären,V.,อธิบาย,y
-erkältet,Adj.,หวัด,y
+erkältet,Adj.,เป็นหวัด,y
 erlauben,V.,อนุญาต (!d),
 erleichtert,Adj.,โล่งอก,y
 erneut,Adj.,ใหม่อีกครั้ง อีกรอบ,y
@@ -230,14 +232,14 @@ frühmorgens,Adv.,เช้าตรู่,y
 funkeln,V.,สะท้อนแสง เป็นระยิบระยับ,y
 fühlen,V.,รู้สึก,y
 ganz,A.,ทั้ง ทั้งหมด เต็ม ๆ,y
-gar nicht,Adc.,ไม่เลย สักน้อย,y
+gar nicht,Adv.,ไม่เลย สักน้อย,y
 geboren,V.,เกิด,y
 geduldig,Adj.,อดทน,y
 gefallen,V.,ทำให้ชอบ (es: gustar),y
 gefährlich,Adj.,อันตราย,y
 gegen,,เกี่ยวกับ (ช่วงเวลา)ประมาณ,y
 gegen (Position),Präp.,มุ่งหน้าไปยัง (บุพบท),y
-gegenüber,Präp.,ฝั่งตรงข้าม ด้านหน้า,y
+gegenüber,Präp.,ฝั่งตรงข้าม,y
 geheim,Adj.,ที่เปิดเผยไม่ได้ ที่เป็นความลับ,y
 gehen,V.,ไป (!f),y
 gelb,Adj.,สีเหลือง,y
@@ -383,7 +385,7 @@ liegen,V.,นอน (en: lay down),y
 link,Adj.,ซ้าย,y
 loben,V.,ชม (ja: 褒める),y
 losgehen,V.,ออกไป เริ่มเดินทาง (~g),y
-lustig,Adj.,ตลก ขำขัน,y
+lustig,Adj.,ตลก ขำขัน (!w),y
 lächeln,V.,ยิ้ม,y
 löschen,V.,ลบ ดับ(ไฟ),y
 lügen,V.,โกหก,y
@@ -482,7 +484,7 @@ reich,Adj.,รวย,y
 reichen,V.,เพียงพอ,y
 reinigen,V.,ทำความสะอาด (ขจัดคราบ เช็ดถู ล้าง ทำให้บริสุทธิ์) (!p!w),y
 reinkommen,V.,เข้า<b><i><u>มา</u></i></b>ข้างใน,y
-reiten,V.,ขี่,y
+reiten,V.,ขี่(ม้า),y
 rennen,V.,วิ่ง พุ่ง ออกตัว,y
 retten,V.,ช่วยชีวิต ช่วยเหลือ,y
 richtig,Adj.,ถูกต้อง,y
@@ -563,6 +565,7 @@ somit,Adv.,ด้วยเหตุนี้ ดังนั้น,y
 sondern,Konj.,แต่ (s),y
 sonnig,Adj.,ที่แดดออก,y
 sonst,Adv.,มิฉะนั้น ไม่งั้น (!a),y
+soweit,Konj.,เท่าที่,y
 sowie,Konj.,อีกทั้งยัง พอ ๆ กับ,y
 sowohl ~ als auch ~,,ทั้งคู่ ทั้ง ~ และ ~,y
 sozial,Adj.,ที่เกี่ยวกับสังคม เข้าสังคมเก่ง,y
@@ -715,7 +718,7 @@ wieso,,ทำไม (!~r),y
 windig,Adj.,ที่มีลมแรง,y
 wirklich,Adj.,จริง ๆ (๒),y
 wissen,V.,รู้,y
-witzig,Adj.,ที่น่าตลก น่าขบขัน น่าสนใจ,y
+witzig,Adj.,ที่น่าตลก น่าขบขัน (!l),y
 woanders,Adv.,ที่อื่น,y
 wofür,,เพื่ออะไร,y
 womit,Adv.,อย่างไร ด้วยวิธีใด ด้วยอะไร,y
@@ -737,7 +740,7 @@ zubereiten,V.,เตรียม (อาหาร),y
 zuerst,Adv.,…ก่อนอื่น อันดับแรก,y
 zufrieden,Adj.,พอใจ,y
 zufällig,Adj.,ที่บังเอิญ,y
-zuhören,V.,ฟัง,y
+zuhören,V.,ฟัง (!h),y
 zuletzt,Ad.,มาเป็นอันดับสุดท้าย ท้ายสุด,y
 zum Beispiel,,ยกตัวอย่าง เช่น,y
 zumachen,[Trennbare] V.,ปิด (ไม่ใช่ไฟฟ้า),y
