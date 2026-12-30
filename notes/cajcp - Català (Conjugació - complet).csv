@@ -19,10 +19,10 @@ verb,jo,tu,ell/ella/vosté,nosaltres,vosaltres,ells/elles/vostés
 [imperfet] voler,volia,volies,volia,volíem,volíeu,volien
 [present de subjuntiu] anar,vaja,vages,vaja,anem,aneu,vagen
 [present de subjuntiu] beure,bega,begues,bega,beguem,begueu,beguen
-[present de subjuntiu] conduir,conduesca,conduesques,conduesca,conduïm,conduïu,conduesquen
+[present de subjuntiu] conduir,conduïsca / conduesca,conduïsques / conduesques,conduïsca / conduesca,conduïm,conduïu,conduïsquen / conduesquen
 [present de subjuntiu] dormir,dorma,dormes,dorma,dormim,dormiu,dormen
 [present de subjuntiu] fer,faça,faces,faça,facem,faceu,facen
-[present de subjuntiu] llegir,llegesca,llegesques,llegesca,llegim,llegiu,llegesquen
+[present de subjuntiu] llegir,llija / llegesca,lliges / llegesques,llija / llegesca,llegim,llegiu,lligen / llegesquen
 [present de subjuntiu] menjar,menge,menges,menge,mengem,mengeu,mengen
 [present de subjuntiu] parlar,parle,parles,parle,parlem,parleu,parlen
 [present de subjuntiu] poder,puga,pugues,puga,puguem,pugueu,puguen
@@ -76,7 +76,7 @@ verb,jo,tu,ell/ella/vosté,nosaltres,vosaltres,ells/elles/vostés
 [present] ser,sóc,eres,és,som,sou,són
 [present] soler,solc,sols,sol,solem,soleu,solen
 [present] tindre,tinc,tens,té,tenim,teniu,tenen
-[present] traduir,traduïsc,traduïxes,traduïx,traduïm,traduïu,traduïxen
+[present] traduir,traduïsc / traduesc,traduïxes / tradueixes,traduïx / tradueix,traduïm,traduïu,traduïxen / tradueixen
 [present] témer,tem,tems,tem,temem,temeu,temen
 [present] venir,vinc,véns,ve,venim,veniu,vénen
 [present] veure,veig,veus,veu,veiem,veieu,veuen

@@ -172,6 +172,7 @@ kemeja,เสื้อเชิต,y
 kenapa,ทำไม,y
 kereta,รถไฟ,y
 kering,แห้ง,y
+kerja,งาน,y
 ketika,ตอนที่ เมื่อ,y
 khusus,พิเศษ เฉพาะ,y
 kiblat,ทิศละหมาด,y
@@ -188,6 +189,7 @@ kurang,ขาด ลบ ลดลง ไม่พอ,y
 lagi,อีก อีกครั้ง,y
 lagu,เพลง,y
 lain,อื่น แตกต่าง,y
+lama,นาน เก่า,y
 lebih,มากกว่า ~กว่า,y
 lelaki,ผู้ชาย,y
 lempar,ขว้าง โยน,y
@@ -288,6 +290,7 @@ putih,สีขาว,y
 ragu,ลังเล ไม่แน่ใจ,y
 ramah,เป็นมิตร,y
 ratusan,หลายร้อย,y
+resmi,เป็นทางการ,y
 restoran,ร้านอาหาร,y
 ribuan,หลายพัน,y
 ringan,เบา,y
@@ -311,9 +314,11 @@ satu,หนึ่ง,y
 saya,ฉัน (!a),y
 sayang,ชอบ รัก (กันเอง เพื่อน ครอบครัว),y
 sebelas,สิบเอ็ด,y
+sebentar,สักครู่ แป๊บเดียว,y
 sederhana,เรียบง่าย,y
 sedih,เศร้า เสียใจ,y
 sedikit,นิดหน่อย,y
+sehat,สุขภาพดี,y
 sejuk,เย็น หนาว (ดี),y
 sejuta,หนึ่งล้าน,y
 sekali,มาก (ขยายคุณศัพท์ / วางข้างหลัง),y
@@ -383,6 +388,7 @@ umum,สาธารณะ ทั่วไป,y
 umur,อายุ,y
 ungu,สีม่วง,y
 untuk,เพื่อ สำหรับ,y
+utama,หลัก (en: main),y
 wanita,ผู้หญิง,y
 warna,สี,y
 ya,ใช่,y

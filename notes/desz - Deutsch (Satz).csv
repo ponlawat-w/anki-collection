@@ -77,6 +77,7 @@ Bärlin กับ Franka อยู่ที่งานเลี้ยง,Bärli
 ชีวิตที่ชานเมืองนั้นเรียบง่ายกว่า,Das Leben auf dem Land ist einfacher.,
 ผู้คนต่างตื่นเต้น,Das Publikum ist begeistert.,
 ห้องนอนอยู่ข้างห้องครัว,Das Schlafzimmer ist neben der Küche.,
+โซฟากว้างกว่าประตู,Das Sofa ist breiter als die Tür.,
 "ค่าแท็กซีจากสนามบินไปยังใจกลางเมืองราคา 32,5 ยูโร",Das Taxi vom Flughafen bis zum Zentrum kostet zweiunddreißig Euro fünfzig.,
 สัตว์นอนหลับวันละครั้ง,Das Tier schläft einmal am Tag.,
 พจนานุกรมมีประโยชน์,Das Wörterbuch ist praktisch.,
@@ -121,6 +122,7 @@ Bärlin กับ Franka อยู่ที่งานเลี้ยง,Bärli
 โทรทัศน์<b><u><i>เปิด</i></u></b>อยู่,Der Fernseher ist an.,
 ปลา(เอก)กินพืช(พหู+a),Der Fisch frisst die Pflanzen.,
 สนามบินตั้งอยู่ทางทิศใต้ของแฟรงก์เฟิร์ต,Der Flughafen liegt südlich von Frankfurt.,
+แม่น้ำตรงนี้กว้างมาก,Der Fluss ist hier sehr breit.,
 คุณตาพูดถึงเวลา(พหู)ในอดีต,Der Großvater spricht von den vergangenen Zeiten.,
 ท้องฟ้าเต็มไปด้วยดวงดาว,Der Himmel ist voll mit Sternen.,
 หมากิน(f)เนื้อ,Der Hund frisst Fleisch.,
@@ -169,6 +171,7 @@ Bärlin กับ Franka อยู่ที่งานเลี้ยง,Bärli
 เสื้อแจ็กเก็ตตัวใหญ่เกินไปสำหรับ(f)ฉัน,Die Jacke ist zu groß für mich.,
 แมวหิวหลังจากได้เห็นหนู,"Die Katze hat Hunger, nachdem sie die Maus gesehen hat.",
 แมวอยากกินปลา(พหู)ตลอดเวลา,Die Katze möchte immer die Fische fressen.,
+เด็ก ๆ เข้ามาในห้องทีละคน,Die Kinder kommen einzeln ins Zimmer.,
 เด็ก ๆ กำลังงีบอยู่ตอนนี้,Die Kinder machen jetzt ein Nickerchen.,
 เนคไท(นี้)สำหรับน้องชายของฉัน,Die Krawatte ist für meinen Bruder.,
 วัวกินหญ้า,Die Kuh frisst das Gras.,
@@ -289,7 +292,7 @@ Bärlin กับ Franka อยู่ที่งานเลี้ยง,Bärli
 มันคือสวน(!P)ที่ไม่มีดอกไม้,Es ist ein Garten ohne Blumen.,
 เกือบเที่ยง,Es ist gleich zwölf.,gleich
 มันอยู่หลังโซฟา,Es ist hinter dem Sofa.,es
-มัน(ก)อยู่(s)ทางทิศตะวันตกของตำบล,Es ist im Westen des Landkreises.,
+มัน(ก)อยู่(s)ทางทิศตะวันตกของอำเภอ,Es ist im Westen des Landkreises.,
 เกือบเที่ยงครึ่ง,Es ist kurz vor halb eins.,kurz
 มันเป็นเวลา 17 นาฬิกาและ<b><u><i>ยัง</i></u></b>เร็วเกินไปสำหรับอาหารเย็น,Es ist siebzehn Uhr und noch zu früh zum Abendessen.,
 มัน(ก)เป็นสีฟ้าทั้งอัน,Es ist völlig blau.,y
@@ -337,6 +340,7 @@ Hans ตอบคำถามครู,Hans antwortet dem Lehrer.,
 วันนี้ตอนเย็นหรอ　ไม่ได้　ตอนนั้นฉันจะไป(g)กับ Hans ที่มหาวิทยาลัย,Heute Abend? Das geht nicht. Da gehe ich mit Hans in die Universität.,
 วันนี้ฉันอารมณ์ดีจริง ๆ เพราะว่าแดดออกและฉันยังได้หยุดอีกด้วย,"Heute bin ich richtig gut drauf, weil die Sonne scheint und ich frei habe.",
 วันนี้อนุญาตให้ลูก ๆ ของฉันดูทีวีได้,Heute dürfen meine Kinder fernsehen.,
+วันนี้เป็นวันพิเศษ,Heute ist ein besonderer Tag.,
 ที่นี่ห้ามสูบบุหรี่,Hier darf man nicht rauchen.,man
 ตรงนี้คือเก้าอี้นวม　มันเก่าเกินไป　เธอไม่อยากได้มันหรอก,Hier ist der Sessel. Er ist zu alt. Du brauchst ihn nicht.,
 ตรงนี้คือวิทยุของฉัน　มันใช้งานได้ดี　เธอเอาไปก็ได้นะ,Hier ist mein Radio. Es funktioniert gut. Du kannst es haben.,du
@@ -350,11 +354,11 @@ Hans ตอบคำถามครู,Hans antwortet dem Lehrer.,
 แขวนรูปไว้ที่ผนังให้หน่อย,Häng das Bild bitte an die Wand.,"- du, bitte"
 ฉัน<u>ทำงานเป็น</u>คนขับรถและทุก ๆ สัปดาห์จะขนมันฝรั่งทอดไปที่นั่น(dh),Ich arbeite als Fahrer und bringe jede Woche Pommes dorthin.,
 ฉันทำงานอย่างเร็ว เพราะการประชุม(M)จะเริ่มตอน 11 โมง,"Ich arbeite schnell, weil das Meeting um elf Uhr anfängt.",
-ฉันจะอบขนมเค้กวันนี้　ฉันอยากได้แป้งหนึ่งกิโล แอปเปิลสามลูก อพริคอตสี่แล้วก็ไข่อีกหก,"Ich backe heute einen Kuchen. Ich brauche ein Kilo Mehl, drei Äpfen, vier Aprikosen und sechs Eier.",
+ฉันจะอบขนมเค้กวันนี้　ฉันอยากได้แป้งหนึ่งกิโล แอปเปิลสามลูก อพริคอตสี่แล้วก็ไข่อีกหก,"Ich backe heute einen Kuchen. Ich brauche ein Kilo Mehl, drei Äpfel, vier Aprikosen und sechs Eier.",
 ฉันได้รับของขวัญมากมายจากพี่น้องของฉันอยู่เสมอ,Ich bekomme von meinen Geschwistern immer viele Geschenke.,
 ฉันใช้สบู่สีขาว,Ich benutze die weiße Seife.,
 ฉันจ่ายค่าไวน์ ค่าอาหารเธอจ่าย,"Ich bezahle den Wein, das Essen bezahlst du.",
-ฉันจ่ายค่าสอบ(!K),Ich bezahle für die Untersuchungen.,
+ฉันจ่ายค่าตรวจ(พหู),Ich bezahle für die Untersuchungen.,
 ฉันมีอาชีพเป็นครู(ญ),Ich bin Lehrerin von Beruf.,
 ฉันไปไปรษณีย์คนเดียว,Ich bin allein zur Post gegangen.,- perfekt<br>- บุพบท: z
 ฉันกำลังพบแพทย์,Ich bin beim Arzt.,
@@ -454,6 +458,7 @@ Hans ตอบคำถามครู,Hans antwortet dem Lehrer.,
 ฉัน<b><i><u>ส่วนใหญ่มักจะ</u></i></b>มาสำนักงาน<b><i><u>ประมาณ</u></i></b>แปดโมงและเปิด(es)คอมพิวเตอร์ก่อนเป็นอันดับแรก,Ich komme meistens gegen acht Uhr ins Büro und schalte erst einmal den Computer ein.,
 ฉันจะมาถึงพรุ่งนี้ตอน 21:34 น. ที่สถานีรถไฟ　เธอมารับไหม,Ich komme morgen um einundzwanzig Uhr vierunddreißig am Bahnhof an. Holst du mich bitte ab?,offiziel
 ฉันชวนเธอมางานวันเกิดของฉัน,Ich lade dich zu meinem Geburtstag ein.,
+ฉันไม่ใส่หัวหอม(พหู+A),Ich lasse die Zwiebeln weg.,
 ฉันอ่านหนังสือ เล่นอินเทอร์เน็ตและบางครั้งก็คุยโทรศัพท์กับเพื่อน(ญ)<u>คนหนึ่ง</u>　แล้วฉันก็เข้านอนตอน<u>ประมาณ</u> 23:00 น.,"Ich lese, surfe im Internet und rufe manchmal eine Freundin an. Ich gehe dann gegen dreiundzwanzig Uhr ins Bett.",offiziel
 ฉันเปิดวิทยุ,Ich mache das Radio an.,- Trennbare Verben
 ฉันปิดวิทยุ,Ich mache das Radio aus.,- Trennbare Verb
@@ -493,15 +498,18 @@ Hans ตอบคำถามครู,Hans antwortet dem Lehrer.,
 ฉันขึ้นรถไฟ,Ich steige in den Zug ein.,
 ฉันวางขวดไว้บนโต๊ะ,Ich stelle die Flasche auf den Tisch.,
 ฉันกำลังหา(ซื้อ)ชุดเดรสหรือไม่ก็กระโปรงอยู่,Ich suche ein Kleid oder einen Rock.,
+ฉันกำลังหาของขวัญที่เหมาะสมสำหรับแม่ของฉัน,Ich suche ein passendes Geschenk für meine Mutter.,
 ฉันแทบจะไม่ดื่มชา,Ich trinke kaum Tee.,
 ฉันฝันถึงม้า,Ich träume von dem Pferd.,
 ฉันเป็นห่วงมากเลย (อดีต),Ich war sehr besorgt.,- Präteritum
 ฉันเพลียมาก ๆ ก็เลยนอนอยู่แต่บนเตียง　แต่วันนี้แข็งแรงเหมือนเดิมแล้ว,Ich war so müde und blieb nur im Bett. Aber heute bin ich wieder gesund.,- Präteritum &amp; Präsent
+ฉันกำลังรอพัสดุอยู่,Ich warte auf ein Paket.,
 ฉันไม่รู้　เราต้องถามใครสักคนนะ,Ich weiß nicht. Wir müssen jemanden fragen.,
 ฉันไม่รู้อะไรเลยเกี่ยวกับอดีตของเขา,Ich weiß nichts über seine Vergangenheit.,
 ฉันตื่นนอน(!as)แล้วก็อาบน้ำ　หลังจากนั้นฉันก็ไปทานอาหารเช้า(ก.)อย่างสงบ,Ich werde wach und dusche. Danach gehe ich in Ruhe frühstücken.,
 ฉันไม่อยากสูญเสียเธอไป,Ich will dich nicht verlieren.,
 ฉันไม่อยากกินยา<sub>(พหู)</sub>,Ich will keine Tabletten nehmen.,- ยา (t)<br>- อยาก (ปราถนา w)
+ฉันอยากส่งพัสดุ(ชิ้นหนึ่ง)ให้เพื่อนของฉัน,Ich will meinem Freund ein Paket schicken.,
 ฉันอาศัยอยู่ในหมู่บ้านเล็ก ๆ แห่งหนึ่ง　ตอนวันเสาร์อาทิตย์<b><i><u>ที่นี่</u></i></b>ไม่มีอะไรทำเลย,Ich wohne in einem kleinen Dorf. Am Wochenende ist hier nichts los.,
 ฉันเคยอยากเป็นนักข่าว(ญ) แต่ด้วยความเห็นของพ่อฉันแล้วฉันควรเป็นเภสัชกร(ญ),"Ich wollte Journalistin werden, aber nach Meinung meines Vaters sollte ich Apothekerin werden.",
 ฉันอยากไปเที่ยวทุกสถานที่ท่องเที่ยวในและรอบ ๆ ปารีสมาก ๆ แต่ฉันทำมันไม่ได้ เพราะว่ามีเวลาไม่พอ,"Ich wollte gern alle Sehenswürdigkeiten in und um Paris besichtigen, aber das konnte ich nicht, weil ich nicht genug Zeit hatte.",Präteritum
@@ -552,6 +560,7 @@ Hans ตอบคำถามครู,Hans antwortet dem Lehrer.,
 <u>ทุกวัน</u>ฉันตื่นนอนตอนหกโมง,Jeden Tag stehe ich um sechs Uhr auf.,offiziell
 ผู้เข้าร่วม<sub>(!Artikel)</sub>แต่ละคนต่างก็นำคำถาม(เอก)ของตัวเองมา,Jeder Teilnehmer bringt seine eigene Frage mit.,
 ทุกคน(!a)ต้องการหยุดพักร้อน,Jeder braucht Urlaub.,
+เด็กแต่ละคน ๆ มีห้องเป็นของตัวเอง,Jedes einzelne Kind hat ein eigenes Zimmer.,
 Julia <u>ก็</u>มีผมสีน้ำตาล　แต่มันยาวกว่า<u>ของฉัน</u>,Julia hat auch braunes Haar. Es ist aber länger als meines.,
 Julia เป็นน้องสาวของฉันและเราอาศัยอยู่ในบ้านหลังเดียวกันในลอนดอน,Julia ist meine Schwester und wir leben im selben Haus in London.,
 Julia เรียกฉันจากที่<b><u>หน้า</u></b>ประตูบ้าน,Julia ruft mir von der Haustür zu.,
@@ -588,6 +597,7 @@ Luki กระโดดข้ามหน้าต่าง,Luki springt durch d
 เธอชอบหมาพอ ๆ กับแมวใช่ไหม,Magst du Hunde sowie Katzen?,(s)
 เธอชอบเพื่อนร่วมงาน(ญ)คนใหม่ไหม,Magst du die neue Kollegin?,
 ได้ยินเสียงอะไรบางอย่างตรงประตูหลังของรถบรรทุก,Man hört Lärm an der Hintertür des Lastwagens.,
+ดอกไม้(พหู)ซื้อทีละดอกก็ได้,Man kann die Blumen auch einzeln kaufen.,
 คนบางคนก็เป็นแบบนั้น,Manche Menschen sind so.,
 บางคนเรียกสิ่งนี้ว่าการทำสมาธิ,Manche nennen das Meditation.,
 บางครั้งพวกเขาเอาเพื่อนมาทานอาหารด้วย,Manchmal bringen sie Freunde zum Essen mit.,

@@ -139,7 +139,7 @@ català valencià,tailandés,Add Reverse
 (m.) l'hivern,ฤดูหนาว,y
 (m.) l'home,ผู้ชาย,y
 (m.) l'hort,สวนผักผลไม้ในบ้าน,y
-(m.) l'hoste,สจ๊วต,y
+(m.) l'hoste,สจ๊วต / แขก(ที่มาพัก),y
 (m.) l'idioma,ภาษา (i),y
 (m.) l'indret,สถานที่,
 (m.) l'infermer,บุรุษพยาบาล,y
@@ -301,7 +301,8 @@ clar,แน่นอน แน่ชัด,y
 clavar un colp,ต่อย,y
 collir,เด็ด ถอน,y
 colossal,มหึมา มหาศาล (c),y
-comptar,เล่า,y
+comptar,นับ,y
+contar,เล่า,y
 conèixer,รู้จัก,y
 cremar,เผา,y
 cridar,ตะโกน เรียก เรียกร้อง,y
@@ -315,7 +316,7 @@ darrere,ด้านหลัง,y
 davall,ด้านล่าง ด้านใต้ (!s),y
 davant,ข้างหน้า,y
 de colp i volta,จู่ ๆ ก็ (๔),y
-de debò,ที่จริงจัง (!s),y
+de debò,จริง ๆ ไม่ได้ล้อเล่น,y
 de franc,ฟรี (!d),y
 de sopte,จู่ ๆ ก็ (๒),y
 de tant en tant,นาน ๆ ที (es: de vez en cuando),y
@@ -389,7 +390,7 @@ el cambrer,บริกรผู้ชาย,y
 el camió,รถบรรทุก,y
 el camp,ค่าย แคมป์,y
 el camperol,ชาวนา (!g),y
-el campionat,การแข่งชันชิงแชมป์,y
+el campionat,การแข่งขันชิงแชมป์,y
 el campió,แชมป์,y
 el camí,ทาง หนทาง ถนน (es: el camino),y
 el canal,คลอง,y
@@ -440,11 +441,12 @@ el colze,ข้อศอก,y
 el col·legi,โรงเรียน (c),y
 el company,เพื่อนร่วมชั้น เพื่อนร่วมงาน (ชาย),y
 el comptable,นักบัญชีผู้ชาย,y
-el compte,เรื่องเล่า บิล,y
+el compte,บิล บัญชี,y
 el concert,คอนเสิร์ต,y
 el conductor,คนขับรถผู้ชาย (!x),y
 el coneixement,ความรู้,y
 el conill,กระต่าย,y
+el conte,นิทาน เรื่องเล่า,y
 el contingut,เนื้อหา,y
 el contracte,สัญญา (ฉบับ),y
 el cor,หัวใจ,y
@@ -508,7 +510,7 @@ el fotògraf,ช่างถ่ายรูปผู้ชาย,y
 el fracàs,ความผิดพลาด ความล้มเหลว,y
 el francés,ภาษาฝรั่งเศส / คนฝรั่งเศส (ช),y
 el fred,ความหนาวเย็น,y
-el frigorífic,ตู้เย็น (กาตาลุญญา),y
+el frigorífic,ตู้เย็น (!n),y
 el front,หน้าผาก,y
 el fruit,ผลไม้,y
 el full de paper,กระดาษจด ชีท,y
@@ -672,7 +674,7 @@ el pèsol,ถั่วลันเตา,y
 el quadern,สมุด (q),y
 el quart,หนึ่งในสี่,y
 el quilòmetre,กิโลเมตร,y
-el rabosot,จิ้งจอก,y
+el rabosot,จิ้งจอก (ช),y
 el raconet,มุมเล็ก ๆ พื้นที่ว่างเล็ก ๆ,y
 el racó,หลืบมุม,y
 el raig,รังสี รัศมี,y
@@ -1042,6 +1044,7 @@ la nena,เด็กผู้หญิง (n),y
 la neta,หลานสาวของปู่ย่าตายาย,y
 la neteja,การทำความสะอาด (คำนาม),y
 la neu,หิมะ,y
+la nevera,ตู้เย็น (!f),y
 la nit,ตอนกลางคืน,y
 la nit de Nadal,คริสต์มาสอีฟ,y
 la nit de cap d'any,คืนวันสิ้นปี,y
@@ -1106,6 +1109,7 @@ la pàgina,หน้า (es: la página),y
 la pàtria,บ้านเกิด ภูมิลำเนา,y
 la pèrdua,การสูญเสีย,y
 la química,วิชาเคมี,y
+la rabosa,จิ้งจอก,y
 la rasqueta,คราด,y
 la raó,เหตุผล (ความคิด ความสัมพันธ์) (!t),y
 la remolatxa,บีตรูต,y
@@ -1187,7 +1191,7 @@ les ulleres,แว่นตา เลนส์,y
 les vacances,การพักร้อน,y
 llançar,ขว้าง โยน (!r),y
 llarg,ยาว,y
-llavar,ล้าง,y
+llavar,ล้าง (!r),y
 llavors,ตอนนั้น ดังนั้น (es: entonces) (!a),y
 llegir,อ่าน,y
 lleig,น่าเกลียด อัปลักษณ์,y
@@ -1258,7 +1262,7 @@ pessimist,มองโลกในแง่ลบ,y
 petar,ทำเสียงกระทบ ปากสั่น,y
 petit,เล็ก (p),y
 picar l'ullet,ขยิบตา,y
-pitjar,เหยียบ เน้น ย้ำ,y
+pitjar,กด เหยียบ,y
 pitjor,แย่กว่า,y
 pla,จริง ๆ แน่ ๆ (คำเน้น),y
 ple,เต็ม,y
@@ -1299,7 +1303,7 @@ regatejar,ต่อรองราคา,y
 relaxar-se,พักผ่อน,y
 religiós,ที่เคร่งศาสนา,y
 renegar,สบถ,y
-rentar,แปรง ขัด (๒) (กริยา),y
+rentar,ล้าง (!ll),y
 rentar-se les dents,แปรงฟัน,y
 respondre,ตอบ,y
 riure,หัวเราะ,y

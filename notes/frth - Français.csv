@@ -60,6 +60,7 @@ amusant,ที่ตลก ที่สนุกสนาน,y
 améliorer,ทำให้ดีขึ้น,y
 américain,ที่เกี่ยวกับอเมริกา,y
 anglais,ที่เกี่ยวกับอังกฤษ,y
+août,สิงหาคม,y
 appartenir,เป็นของ (เจ้าของ=กรรม),y
 appeler,เรียก,y
 apporter,เอามา เอามาให้,y
@@ -75,6 +76,7 @@ autre,อื่น อันอื่น อีก,y
 avant,ก่อน,y
 avec,กับ ด้วย,y
 avoir,มี,y
+avril,เมษายน,y
 bas,ต่ำ เตี้ย,y
 beau,สวย ดูดี (!j),y
 beaucoup,มาก,y
@@ -85,7 +87,7 @@ bleu,สีน้ำเงิน,y
 blond,ที่มีสีทอง บลอนด์,y
 boire,ดื่ม,y
 bon,ดี,y
-brancher,เชื่อมต่อ,y
+brancher,เสียบปลั๊ก ต่อสาย,y
 bronzer,ผิวกลายเป็นสีแทน,y
 bête,โง่ งี่เง่า,y
 cacher,ซ่อน,y
@@ -140,6 +142,7 @@ dormir,หลับ,y
 doux,หวาน นุ่ม สุภาพ,y
 drôle,ตลก,y
 dès,จาก ทันทีที่,y
+décembre,ธันวาคม,y
 déjeuner,กินอาหารเช้า/กลางวัน,y
 déjà,แล้ว,y
 désolé,ขอโทษ ที่รู้สึกผิด,y
@@ -167,6 +170,7 @@ fort,แข็งแรง,y
 fou,บ้า (ช),y
 franc,ตรงไปตรงมา เปิดเผย,y
 froid,เย็น,y
+février,กุมภาพันธ์,y
 gagner,ชนะ ได้เงิน,y
 gentil,สุภาพใจดี (!s),y
 grand,ใหญ่,y
@@ -180,11 +184,14 @@ important,สำคัญ,y
 impossible,เป็นไปไม่ได้,y
 intéresser,ทำให้สนใจ,y
 italien,ที่เกี่ยวกับอิตาลี,y
+janvier,มกราคม,y
 japonais,ที่เกี่ยวกับญี่ปุ่น,y
 jaune,สีเหลือง,y
 jeune,ที่อายุน้อย เด็ก,y
 joli,สวยงาม หล่อ งดงาม (!b),y
 jouer,เล่น,y
+juillet,กรกฎาคม,y
+juin,มิถุนายน,y
 jusque,จนกระทั่ง ไปถึง,y
 juste,แค่ เพียง ใช่,y
 l'enfant,เด็ก,y
@@ -257,7 +264,7 @@ la pomme de terre,มันฝรั่ง,y
 la porte,ประตู,y
 la pêche,ลูกพีช,y
 la recette,สูตรอาหาร,y
-la robe,เสื้อ ชุดเดรส,y
+la robe,ชุดเดรส กระโปรงชุด,y
 la rose,ดอกกุหลาบ,y
 la rue,ถนน,y
 la réservation,การจอง,y
@@ -379,6 +386,7 @@ le porc,เนื้อหมู,y
 le portable,โทรศัพท์มือถือ,y
 le portefeuille,กระเป๋าเงิน,y
 le poulet,ไก่,y
+le projet,โครงการ,y
 le pull,เสื้อกันหนาว สเวตเตอร์,y
 le père,พ่อ,y
 le quartier,หนึ่งในสี่ ย่าน เขต,y
@@ -425,6 +433,8 @@ lorsque,เมื่อ ตอนที่ (!q),y
 lourd,หนัก,y
 là-bas,แถวนั้น ตรงนั้น,y
 léger,เบา,y
+magnifique,วิเศษ อลังการ,y
+mai,พฤษภาคม,y
 maintenant,ตอนนี้,y
 malade,ป่วย,y
 malgré,แม้ว่า (+นาม),y
@@ -432,6 +442,7 @@ manger,กิน,y
 marcher,เดิน,y
 marocain,ที่เกี่ยวกับโมรอกโก,y
 marron,สีน้ำตาล,y
+mars,มีนาคม,y
 mauvais,แย่ ผิด เลว,y
 mettre,ใส่ สวม (!p),y
 mexicain,ที่เกี่ยวกับเม็กซิโก,y
@@ -451,9 +462,11 @@ noir,สีดำ,y
 nombreux,หลากหลาย มาก (!b),y
 nouveau / nouvel,ใหม่ (ช),y
 nouvelle,ใหม่ (ญ),y
+novembre,พฤศจิกายน,y
 nu,ที่เปลือย,y
 nul,ไร้ค่า ว่างเปล่า แย่,y
 occupé,ยุ่ง ไม่ว่าง,y
+octobre,ตุลาคม,y
 offrir,ให้เป็นของขวัญ เสนอให้,y
 on,ใครบางคน พวกเรา,y
 orange,สีส้ม,y
@@ -520,6 +533,7 @@ sec,แห้ง (ช),y
 second,ลำดับที่สอง (!d),y
 selon,อิงโดย ขึ้นกับ (es: según),y
 sept,เจ็ด,y
+septembre,กันยายน,y
 seul,โดดเดี่ยว คนเดียว,y
 signifier,มีความหมาย,y
 simple,ง่าย (!f),y

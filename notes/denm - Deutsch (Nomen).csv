@@ -84,7 +84,7 @@ das Fußballspiel,Fußballspiel,die Fußballspiele,การแข่งขั�
 das Fußballteam,Fußballteam,die Fußballteams,ทีมฟุตบอล,y
 das Fähnchen,,,ธง (ผืนเล็ก),y
 das Geburtsdatum,Geburtsdatum,die Geburtsdaten,วันเดือนปีที่เกิด,y
-das Gebäck,Gebäck,,บิสกิต,y
+das Gebäck,Gebäck,,ขนมอบ,y
 das Gebäude,Gebäude,die Gebäude,อาคาร,y
 das Gefühl,Gefühl,die Gefühle,ความรู้สึก,y
 das Gehalt,Gehalt,die Gehälter,เงินเดือน,y
@@ -129,7 +129,7 @@ das Huhn,Huhn,die Hühner,ไก่ตัวเมีย,y
 das Hähnchen,Hähnchen,die Hähnchen,ไก่ เนื้อไก่,y
 das Häschen,Häschen,die Häschen,ลูกกระต่าย,y
 das Häuschen,,,กระท่อม บ้านหลังเล็ก ๆ,y
-das Innere,Innere,die Inneren,ภายใน,y
+das Innere,Innere,,ภายใน,y
 das Insekt,Insekt,die Insekten,แมลง,y
 das Interesse,Interesse,die Interessen,ความสนใจ,y
 das Jahr,Jahr,die Jahre,ปี,y
@@ -155,7 +155,7 @@ das Land,Land,die Länder,ประเทศ,y
 das Leben,Leben,die Leben,ชีวิต,y
 das Leder,Leder,,หนังสัตว์,y
 das Lenkrad,Lenkrad,die Lenkräder,พวงมาลัย,y
-das Lesen,Lesen,die Lesen,การอ่านหนังสือ,y
+das Lesen,Lesen,,การอ่านหนังสือ,y
 das Licht,Licht,die Lichter,ไฟ แสง (!F),y
 das Lieblingsessen,Lieblingsessen,die Lieblingsessen,อาหารโปรด,y
 das Lieblingsgetränk,Lieblingsgetränk,die Lieblingsgetränke,เครื่องดื่มโปรด,y
@@ -184,6 +184,7 @@ das Obst,Obst,,ผลไม้ (O),y
 das Ohr,Ohr,die Ohren,หู,y
 das Opfer,Opfer,die Opfer,ผู้ประสบภัย เหยื่อ,y
 das Paar,Paar,die Paare,คู่,y
+das Paket,Paket,die Pakete,พัสดุ,y
 das Papier,Papier,die Papiere,กระดาษ,y
 das Parfüm,Parfüm,die Parfüme / die Parfüms,น้ำหอม,y
 das Pausenbrot,,,แซนด์วิช,y
@@ -245,9 +246,9 @@ das Tischtennis,,,ปิงปอง,y
 das Tischtuch,,,ผ้าปูโต๊ะ,y
 das Toilettenpapier,,,กระดาษชำระ,y
 das Tor,Tor,die Tore,ประตู(นอกบ้าน) ซุ้ม,y
-das Training,Training,die Training,การฝึก การซ้อม,y
+das Training,Training,die Trainings,การฝึก การซ้อม,y
 das Tuch,Tuch,die Tücher,ผ้า,y
-das Turnen,Turnen,,วิชาพละ,y
+das Turnen,Turnen,,ยิมนาสติก วิชาพละ,y
 das Ufer,Ufer,die Ufer,ตลิ่ง,y
 das Verbot,Verbot,die Verbote,การห้าม,y
 das Verhältnis,Verhältnis,die Verhältnisse,อัตราส่วน ความสัมพันธ์ (เชิงปริมาณ),y
@@ -278,7 +279,7 @@ der Alkohol,Alkohol,,แอลกอฮอล,y
 der Anfänger,,,มือใหม่,y
 der Angestellter,Angestellter,,พนักงานบริษัท,y
 der Anzug,Anzug,die Anzüge,ชุดสูท,y
-der Apfel,Apfel,die Äpfen,แอปเปิล,y
+der Apfel,Apfel,die Äpfel,แอปเปิล,y
 der Apotheker,Apotheker,die Apotheker,เภสัชกร,y
 der April,April,,เมษายน,y
 der Arbeitgeber,,,นายจ้าง,y
@@ -361,7 +362,6 @@ der Elektriker,Elektriker,die Elektriker,ช่างไฟฟ้า,y
 der Enkel,Enkel,die Enkel,หลานชายของปู่ย่าตายาย,y
 der Erfolg,Erfolg,die Erfolge,ความสำเร็จ,y
 der Ernst,Ernst,,ความจริงจัง,y
-der Erwachsener,Erwachsener,die Erwachsenen,ผู้ใหญ่,y
 der Fachmann,,,ผู้เชี่ยวชาญ,y
 der Fahrer,Fahrer,,พนักงานขับรถ คนขับรถ,y
 der Familienname,Familienname,die Familiennamen,นามสกุล (F…),y
@@ -413,13 +413,13 @@ der Haushalt,Haushalt,die Haushalte,งานบ้าน,y
 der Herbst,Herbst,die Herbste,ฤดูใบไม้ร่วง,y
 der Herd,Herd,die Herde,เตา,y
 der Himmel,Himmel,,ท้องฟ้า,y
-der Hof,Hof,die Höfe,ชานบ้าน,y
+der Hof,Hof,die Höfe,ลานบ้าน,y
 der Honig,Honig,,น้ำผึ้ง,y
 der Humor,Humor,,อารมณ์ขัน,y
 der Hund,Hund,die Hunde,สุนัข,y
 der Hunger,Hunger,,ความหิว,y
 der Husten,Husten,,อาการไอ,y
-der Hut,Hut,die Hüter,หมวก (ปีกรอบ),y
+der Hut,Hut,die Hüte,หมวก (ปีกรอบ),y
 der Imbiss,Imbiss,die Imbisse,แผงขายอาหาร ร้านอาหารเล็ก ๆ,y
 der Ingenieur,Ingenieur,,วิศวกร,y
 der Ingwer,Ingwer,die Ingwer,ขิง,y
@@ -440,7 +440,6 @@ der Keks,Keks,die Kekse,คุกกี้,y
 der Keller,Keller,die Keller,ห้องใต้ดิน,y
 der Kellner,Kellner,,บริกร,y
 der Kinderspielplatz,,,สนามเด็กเล่น,y
-der Klausur,Klausur,die Klausuren,การสอบ (ในโรงเรียน),y
 der Kleinfinger,,,นิ้วก้อย,y
 der Knoblauch,Knoblauch,,กระเทียม,y
 der Knopf,Knopf,die Knöpfe,กระดุม,y
@@ -501,7 +500,7 @@ der Mund,Mund,die Münder,ปาก,y
 der Mut,Mut,,ความกล้าหาญ ความพยายาม,y
 der März,März,,มีนาคม,y
 der Mülleimer,Mülleimer,die Mülleimer,ถังขยะ,y
-der Nachbar,Nachbarn,die Nachbarn,เพื่อนบ้าน,y
+der Nachbar,Nachbar,die Nachbarn,เพื่อนบ้าน,y
 der Nachmittag,Nachmittag,die Nachmittage,ตอนบ่าย,y
 der Nachname,Nachname,die Nachnamen,นามสกุล (N…),y
 der Nachtisch,Nachtisch,die Nachtische,ของหวาน อาหารหลังมื้อหลัก,y
@@ -554,7 +553,7 @@ der Reifen,Reifen,die Reifen,ยางรถ,y
 der Reis,Reis,,ข้าว,y
 der Reiseführer,,,หนังสือนำเที่ยว,y
 der Rentner,,,คนที่เกษียณแล้ว,y
-der Rettungsschwimmer,,,ยามชายฝั่ง,y
+der Rettungsschwimmer,,,ไลฟ์การ์ด,y
 der Ring,Ring,die Ringe,แหวน,y
 der Ringfinger,,,นิ้วนาง,y
 der Rock,Rock,die Röcke,กระโปรง,y
@@ -683,6 +682,7 @@ der Zucker,Zucker,,น้ำตาล,y
 der Zufall,Zufall,die Zufälle,ความบังเอิญ,y
 der Zug,Zug,die Züge,รถไฟ (!B),y
 der Zwilling,Zwilling,die Zwillinge,ฝาแฝด,y
+der/die Erwachsene,Erwachsene,die Erwachsenen,ผู้ใหญ่,y
 der/die Fremde,Fremde,die Fremden,คนแปลกหน้า,y
 der/die Kranke,Kranke,die Kranken,ผู้ป่วย (!P),y
 der/die Verwandte,Verwandte,die Verwandten,ญาติ,y
@@ -692,7 +692,7 @@ die Ahnung,Ahnung,die Ahnungen,ความรู้ทันเหตุกา�
 die Allergie,Allergie,die Allergien,อาการแพ้,y
 die Allgemeine Geschäftsbedingungen,,,ข้อกำหนดและเงื่อนไขทั่วไป,y
 die Alpen,Alpen,,เทือกเขาแอลปส์,y
-die Angst,Angst,die Ängst,ความกลัว,y
+die Angst,Angst,die Ängste,ความกลัว,y
 die Ansichtskarte,Ansichtskarte,die Ansichtskarten,โปสการ์ด (!P),y
 die Antwort,Antwort,die Antworten,คำตอบ (a),y
 die Anzeige,Anzeige,die Anzeigen,โฆษณา,y
@@ -865,6 +865,7 @@ die Kirche,Kirche,die Kirchen,โบสถ์,y
 die Kirsche,Kirsche,die Kirschen,เชอร์รี,y
 die Kiste,Kiste,die Kisten,กล่อง ลัง,y
 die Klasse,Klasse,die Klassen,ชั้นเรียน วิชาเรียน คาบเรียน (en: class),y
+die Klausur,Klausur,die Klausuren,การสอบ (ในโรงเรียน),y
 die Kleidung,Kleidung,die Kleidungen,เสื้อผ้า,y
 die Kleinigkeit,,,ของเล็ก ๆ น้อย ๆ ของจุกจิก,y
 die Klimaanlage,Klimaanlage,die Klimaanlagen,เครื่องปรับอากาศ,y
@@ -886,7 +887,7 @@ die Krankheit,,,ความเจ็บป่วย,y
 die Krawatte,Krawatte,die Krawatten,เนคไท,y
 die Kreditkarte,,,บัตรเครดิต,y
 die Kreuzung,,,ทางตัด สี่แยก,y
-die Kugel,Kugel,die Kugeln,ลูกบอล ทรงกลม,y
+die Kugel,Kugel,die Kugeln,ทรงกลม ลูกกลม ๆ,y
 die Kuh,Kuh,die Kühe,วัว (!R),y
 die Kultur,Kultur,die Kulturen,วัฒนธรรม,y
 die Kundin,Kundin,die Kundinnen,ลูกค้า (ญ),y
@@ -940,11 +941,11 @@ die Natur,Natur,die Naturen,ธรรมชาติ,y
 die Nebenkosten,,,ค่าเช่า (ส่วนที่เป็นสาธารณูปโภค),y
 die Nichte,Nichte,die Nichten,หลานสาว (ของลุงป้าน้าอา),y
 die Nordsee,Nordsee,,ทะเลเหนือ,y
-die Not,Not,die Nöte,ความต้องการ,y
+die Not,Not,die Nöte,ความเดือดร้อน ความขัดสน,y
 die Notiz,Notiz,die Notizen,การจดโน้ต ข้อความสั้น,y
 die Nudel,Nudel,die Nudeln,ก๋วยเตี๋ยว พาสต้า,y
 die Nummer,Nummer,die Nummern,เลข,y
-die Nähe,Nähe,,ละแวกใกล้ ๆ บริเวณใกล้ ๆ (คำนาม),y
+die Nähe,Nähe,,ความใกล้ บริเวณใกล้ ๆ,y
 die Obstdiät,Obstdiät,,การไดเอ็ตโดยทานแต่ผลไม้,y
 die Oma,Oma,die Omas,ย่า ยาย (O),y
 die Oper,Oper,die Opern,โอเปรา,y
@@ -1051,7 +1052,7 @@ die Tasse,Tasse,die Tassen,แก้ว (taza),y
 die Technologie,Technologie,die Technologien,เทคโนโลยี,y
 die Telefonnummer,Telefonnummer,die Telefonnummern,หมายเลขโทรศัพท์,y
 die Telefonzelle,Telefonzelle,die Telefonzellen,ตู้โทรศัพท์,y
-die Terasse,Terasse,die Terassen,ชานบ้าน,y
+die Terrasse,Terrasse,die Terrassen,ชานบ้าน,y
 die Therapie,Therapie,die Therapien,การบำบัด การรักษา,y
 die Tierwelt,,,สัตว์ประจำถิ่น,y
 die Tochter,Tochter,die Töchter,ลูกสาว,y
@@ -1068,7 +1069,7 @@ die Umgebung,,,บริเวณรอบ ๆ บริเวณที่แว
 die Umwelt,Umwelt,die Umwelten,สภาพแวดล้อม สิ่งแวดล้อม,y
 die Universität,Universität,die Universitäten,มหาวิทยาลัย,y
 die Unterkunft,Unterkunft,die Unterkünfte,ที่พัก,y
-die Untersuchung,Untersuchung,die Untersuchungen,การสอบ,
+die Untersuchung,Untersuchung,die Untersuchungen,การตรวจ การสืบสวน,
 die Vase,Vase,die Vasen,แจกัน,y
 die Veranstaltung,Veranstaltung,die Veranstaltungen,งาน อีเวนต์,y
 die Verbindung,,,การเชื่อมต่อ,y

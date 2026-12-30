@@ -151,7 +151,7 @@ echt,Adj.,ที่มีอยู่จริง ที่เป็นของ
 egal,Adj.,ไม่สำคัญ เท่า ๆ กัน พอ ๆ กัน,y
 ehemalig,Adj.,เก่า (ex),y
 eher,Adv.,เช้ากว่า เร็วกว่า ชอบมากกว่า,y
-eigen,Adj.,ของเอง ที่เป็นของตัวเอง (one's self),y
+eigen,Adj.,ของเอง ที่เป็นของตัวเอง (en: own),y
 eigentlich,Adj.Adv.,"จริง ๆ ว่าแต่ (en: actually, really)<br>หลัก ๆ (en: main, primary)",y
 ein bisschen,,นิดหน่อย,y
 eindeutig,Adj.,ชัดเจน แน่ชัด (!d),y
@@ -203,7 +203,7 @@ fast,Adv.,เกือบ (f),y
 faul,Adj.,ขี้เกียจ,y
 faulenzen,V.,นั่ง ๆ นอน ๆ ไม่ทำอะไร,y
 fegen,V.,กวาด,y
-fehlen,V.,หายไป ทำให้คิดถึง,y
+fehlen,V.,ขาดไป ทำให้คิดถึง,y
 feiern,V.,เฉลิมฉลอง จัดงานเลี้ยง,y
 fern,Adj.,ไกล (f),y
 fernbleiben,V.,อยู่ห่างออกไป <i><b><u>(กริยา)</u></b></i>,y
@@ -285,7 +285,7 @@ helfen,V.,ช่วยเหลือ,y
 hell,Adj.,สว่าง,y
 herausfinden,V.,ค้นพบ พบว่า ได้รู้เรื่อง,y
 herausholen,V.,เอาออก เอาออกมา,y
-herein,Adv.,ในนี้ ทางด้านในนี้,
+herein,Adv.,เข้ามาข้างใน (นี้),
 herkommen,V.,มาที่นี่,y
 hervor,Adv.,มาข้างหน้า,y
 herzen,V.,กอด (แน่น),y
@@ -295,7 +295,7 @@ heutig,Adj.,ของวันนี้ ของทุกวันนี้ ท
 hilfreich,Adj.,ซึ่งช่วยเหลือ ที่เป็นประโยชน์,y
 hilfsbereit,Adj.,ที่ให้ความร่วมมือ,y
 hin und her,,ไป ๆ มา ๆ,y
-hinein,Adv.,ข้างใน เข้าไปข้างใน (นั้น),y
+hinein,Adv.,เข้าไปข้างใน (นั้น),y
 hineingehen,V.,เข้าไปข้างใน (~g),y
 hinfahren,V.,ไปที่นั่น,y
 hinfallen,V.,ล้มลง,y
@@ -323,14 +323,14 @@ in Ordnung,,โอเค ปกติดี,y
 in den Abfall werfen,V.,ทิ้งขยะ ทิ้งลงถังขยะ,y
 individuell,Adj.,ที่เป็นของแต่ละคน แบบตามสั่ง,y
 informieren,V.,ให้ข้อมูล,y
-innen,Adv.,ที่อยู่ด้านใน,y
+innen,Adv.,ด้านใน ข้างใน,y
 innere,Adj.,ที่อยู่ภายใน,y
 ins Bett gehen,V.,ไปนอน,y
 inzwischen,Adv.,ในขณะเดียวกันนั้น (en: meanwhile),y
 irgendwie,Adv.,ไม่ทางใดก็ทางหนึ่ง (en: somehow),y
 je,Prär. / Adv.,ต่อ แต่ละ เคยสักครั้ง,y
 jedenfalls,Adv.,อย่างน้อย อย่างไรก็ดี ไม่ว่าอย่างไร เป็นที่แน่,y
-jedoch,Adv.,แต่ แม้ว่า แต่ว่า (!a),y
+jedoch,Adv.,แต่ อย่างไรก็ตาม (!a),y
 jemand,pron.,ใครบางคน สักคน,y
 joggen,V.,วิ่งออกกำลังกาย จอกกิ้ง,y
 jugendlich,Adj.,ที่เป็นวัยรุ่น,y
@@ -458,6 +458,7 @@ oder,Konj.,หรือ (o),y
 offen,Adj.,ที่เปิดอยู่,y
 oft,Adv.,บ่อย ๆ (!m),y
 ohne,Adv.,ไม่เอา ปราศจาก 無しで,y
+passen,V.,พอดี เข้ากัน,y
 passend,Adj.,ที่เหมาะสม,y
 passieren,V.,เกิดขึ้น,y
 peinlich,Adj.,น่าอาย น่าขายหน้า,y
@@ -624,7 +625,7 @@ unbedingt wollen,V.,ต้องการมาก ๆ ต้องการจ�
 und zwar,,โดยเฉพาะอย่างยิ่ง (uz),y
 unfreundlich,Adj.,ไม่เป็นมิตร,y
 ungefähr,Adv.,ประมาณ (จำนวน),y
-unheimlich,Adj.,น่ากลัว ดูเศร้าหมอง / มาก ๆ,y
+unheimlich,Adj.,น่ากลัว น่าขนลุก / มาก ๆ,y
 unregelmäßig,Adj.,ไม่เป็นไปตามกฎ,y
 unter,Präp.,ด้านล่าง ด้านใต้,y
 untergehen,V.,จม ตก,y
@@ -690,7 +691,7 @@ wechseln,V.,เปลี่ยน แลกเปลี่ยน,y
 wecken,V.,ปลุก,y
 weder ~ noch ~,,ไม่ทั้ง ~ และ ~,y
 wegen,Präp.,เพราะว่า เนื่องจาก (ใช้คู่กับคำนาม),y
-weglassen,V.,ปล่อยไว้ ปล่อยอย่างที่เป็น,y
+weglassen,V.,ไม่ใส่ ละไว้ ตัดออก,y
 wegmüssen,V.,จำเป็นต้องไป,y
 wegwerfen,V.,ขว้างออกไป ทิ้งไป,y
 weh tun,V.,เจ็บ ปวด,y
